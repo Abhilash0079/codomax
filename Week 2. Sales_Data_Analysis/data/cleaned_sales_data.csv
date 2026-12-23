@@ -1,0 +1,1186 @@
+Order ID,Product,Quantity Ordered,Price Each,Order Date,Purchase Address,Sales,Month,Month Name,City
+10802,iPhone 15,1,799.0,2026-03-01 09:58:00,"270 Main St, Patna, BR",799.0,3,Mar,Patna
+10678,Lightning Charging Cable,1,14.95,2026-06-14 14:11:00,"140 Main St, Bengaluru, KA",14.95,6,Jun,Bengaluru
+10044,USB-C Charging Cable,1,11.95,2026-12-06 13:53:00,"302 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10991,Lightning Charging Cable,1,14.95,2026-11-23 20:50:00,"794 Main St, Mumbai, MH",14.95,11,Nov,Mumbai
+10071,USB-C Charging Cable,1,11.95,2026-11-21 20:55:00,"10 Main St, Delhi, DL",11.95,11,Nov,Delhi
+10705,Apple AirPods,1,150.0,2026-02-14 19:21:00,"201 Main St, Mumbai, MH",150.0,2,Feb,Mumbai
+10909,Lightning Charging Cable,1,14.95,2026-04-10 15:28:00,"468 Main St, Mumbai, MH",14.95,4,Apr,Mumbai
+10211,Lightning Charging Cable,1,14.95,2026-08-25 21:27:00,"968 Main St, Pune, MH",14.95,8,Aug,Pune
+10600,27in 4K Gaming Monitor,1,389.99,2026-01-07 16:06:00,"113 Main St, Pune, MH",389.99,1,Jan,Pune
+10307,Wired Headphones,4,19.99,2026-08-07 10:10:00,"633 Main St, Delhi, DL",79.96,8,Aug,Delhi
+10479,USB-C Charging Cable,1,11.95,2026-12-04 12:31:00,"584 Main St, Bengaluru, KA",11.95,12,Dec,Bengaluru
+10949,USB-C Charging Cable,3,11.95,2026-11-07 18:19:00,"419 Main St, Pune, MH",35.849999999999994,11,Nov,Pune
+10876,Wired Headphones,2,19.99,2026-03-03 14:47:00,"801 Main St, Kolkata, WB",39.98,3,Mar,Kolkata
+10598,USB-C Charging Cable,4,11.95,2026-03-07 08:46:00,"762 Main St, Hyderabad, TS",47.8,3,Mar,Hyderabad
+11070,Lightning Charging Cable,1,14.95,2026-05-19 10:33:00,"26 Main St, Bengaluru, KA",14.95,5,May,Bengaluru
+11163,27in 4K Gaming Monitor,2,389.99,2026-06-11 16:47:00,"135 Main St, Delhi, DL",779.98,6,Jun,Delhi
+10232,Apple AirPods,3,150.0,2026-08-24 09:45:00,"686 Main St, Mumbai, MH",450.0,8,Aug,Mumbai
+10839,Lightning Charging Cable,1,14.95,2026-09-03 13:07:00,"869 Main St, Kolkata, WB",14.95,9,Sep,Kolkata
+10372,iPhone 15,1,799.0,2026-01-02 19:00:00,"567 Main St, Delhi, DL",799.0,1,Jan,Delhi
+10714,iPhone 15,1,799.0,2026-07-01 16:30:00,"594 Main St, Bengaluru, KA",799.0,7,Jul,Bengaluru
+10426,Apple AirPods,2,150.0,2026-08-15 09:32:00,"338 Main St, Delhi, DL",300.0,8,Aug,Delhi
+11165,27in 4K Gaming Monitor,2,389.99,2026-03-22 11:04:00,"56 Main St, Delhi, DL",779.98,3,Mar,Delhi
+10782,Lightning Charging Cable,1,14.95,2026-08-24 20:14:00,"717 Main St, Mumbai, MH",14.95,8,Aug,Mumbai
+11153,Lightning Charging Cable,1,14.95,2026-10-21 11:54:00,"471 Main St, Patna, BR",14.95,10,Oct,Patna
+10295,USB-C Charging Cable,1,11.95,2026-03-02 13:15:00,"93 Main St, Kolkata, WB",11.95,3,Mar,Kolkata
+10452,Wired Headphones,1,19.99,2026-08-19 13:18:00,"662 Main St, Hyderabad, TS",19.99,8,Aug,Hyderabad
+10590,USB-C Charging Cable,1,11.95,2026-03-13 11:34:00,"840 Main St, Mumbai, MH",11.95,3,Mar,Mumbai
+10411,Lightning Charging Cable,1,14.95,2026-05-13 21:13:00,"592 Main St, Hyderabad, TS",14.95,5,May,Hyderabad
+10586,Wired Headphones,1,19.99,2026-04-04 14:10:00,"26 Main St, Mumbai, MH",19.99,4,Apr,Mumbai
+10950,USB-C Charging Cable,1,11.95,2026-09-27 21:26:00,"470 Main St, Patna, BR",11.95,9,Sep,Patna
+10694,Bose SoundSport Headphones,2,99.99,2026-04-07 16:50:00,"990 Main St, Chennai, TN",199.98,4,Apr,Chennai
+10579,Bose SoundSport Headphones,2,99.99,2026-08-27 11:33:00,"420 Main St, Hyderabad, TS",199.98,8,Aug,Hyderabad
+11159,27in 4K Gaming Monitor,1,389.99,2026-11-14 15:00:00,"400 Main St, Delhi, DL",389.99,11,Nov,Delhi
+10889,USB-C Charging Cable,1,11.95,2026-02-04 16:19:00,"770 Main St, Delhi, DL",11.95,2,Feb,Delhi
+10891,Wired Headphones,2,19.99,2026-10-28 15:06:00,"756 Main St, Mumbai, MH",39.98,10,Oct,Mumbai
+10197,Wired Headphones,2,19.99,2026-10-22 16:44:00,"248 Main St, Mumbai, MH",39.98,10,Oct,Mumbai
+10744,Lightning Charging Cable,1,14.95,2026-08-06 17:23:00,"289 Main St, Mumbai, MH",14.95,8,Aug,Mumbai
+10366,USB-C Charging Cable,1,11.95,2026-06-06 18:03:00,"75 Main St, Pune, MH",11.95,6,Jun,Pune
+10124,iPhone 15,1,799.0,2026-02-09 19:57:00,"486 Main St, Mumbai, MH",799.0,2,Feb,Mumbai
+11038,Wired Headphones,1,19.99,2026-10-23 12:03:00,"70 Main St, Bengaluru, KA",19.99,10,Oct,Bengaluru
+10045,Mechanical Keyboard,1,89.5,2026-04-19 15:51:00,"906 Main St, Chennai, TN",89.5,4,Apr,Chennai
+10757,USB-C Charging Cable,1,11.95,2026-09-15 10:56:00,"582 Main St, Hyderabad, TS",11.95,9,Sep,Hyderabad
+10680,USB-C Charging Cable,1,11.95,2026-11-25 19:50:00,"798 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10936,Lightning Charging Cable,1,14.95,2026-05-05 08:59:00,"723 Main St, Bengaluru, KA",14.95,5,May,Bengaluru
+11181,Lightning Charging Cable,1,14.95,2026-12-24 21:03:00,"616 Main St, Mumbai, MH",14.95,12,Dec,Mumbai
+10440,iPhone 15,1,799.0,2026-02-08 11:34:00,"932 Main St, Pune, MH",799.0,2,Feb,Pune
+11016,USB-C Charging Cable,1,11.95,2026-12-02 19:44:00,"713 Main St, Kolkata, WB",11.95,12,Dec,Kolkata
+10108,Lightning Charging Cable,1,14.95,2026-10-11 10:43:00,"454 Main St, Bengaluru, KA",14.95,10,Oct,Bengaluru
+10082,Apple AirPods,1,150.0,2026-09-24 17:28:00,"567 Main St, Kolkata, WB",150.0,9,Sep,Kolkata
+11012,USB-C Charging Cable,1,11.95,2026-12-24 14:00:00,"157 Main St, Delhi, DL",11.95,12,Dec,Delhi
+11199,MacBook Pro Laptop,1,1700.0,2026-10-08 19:31:00,"973 Main St, Bengaluru, KA",1700.0,10,Oct,Bengaluru
+10171,Lightning Charging Cable,1,14.95,2026-10-08 12:34:00,"430 Main St, Mumbai, MH",14.95,10,Oct,Mumbai
+10539,Mechanical Keyboard,1,89.5,2026-07-15 08:19:00,"364 Main St, Pune, MH",89.5,7,Jul,Pune
+10142,Bose SoundSport Headphones,1,99.99,2026-04-10 11:32:00,"32 Main St, Hyderabad, TS",99.99,4,Apr,Hyderabad
+10998,Wired Headphones,1,19.99,2026-03-28 10:33:00,"564 Main St, Delhi, DL",19.99,3,Mar,Delhi
+10993,27in 4K Gaming Monitor,1,389.99,2026-05-26 20:20:00,"853 Main St, Bengaluru, KA",389.99,5,May,Bengaluru
+10278,USB-C Charging Cable,1,11.95,2026-09-03 08:29:00,"890 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10077,Wired Headphones,2,19.99,2026-11-20 20:14:00,"536 Main St, Pune, MH",39.98,11,Nov,Pune
+10079,USB-C Charging Cable,4,11.95,2026-06-03 10:30:00,"949 Main St, Bengaluru, KA",47.8,6,Jun,Bengaluru
+10129,USB-C Charging Cable,1,11.95,2026-01-24 13:59:00,"113 Main St, Delhi, DL",11.95,1,Jan,Delhi
+10430,USB-C Charging Cable,1,11.95,2026-02-01 17:12:00,"931 Main St, Chennai, TN",11.95,2,Feb,Chennai
+10050,MacBook Pro Laptop,1,1700.0,2026-03-01 20:49:00,"802 Main St, Bengaluru, KA",1700.0,3,Mar,Bengaluru
+10345,Lightning Charging Cable,1,14.95,2026-06-12 16:27:00,"208 Main St, Mumbai, MH",14.95,6,Jun,Mumbai
+10763,Apple AirPods,1,150.0,2026-04-23 20:08:00,"332 Main St, Patna, BR",150.0,4,Apr,Patna
+11126,Lightning Charging Cable,1,14.95,2026-08-25 10:37:00,"81 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+10814,Lightning Charging Cable,2,14.95,2026-12-11 08:26:00,"569 Main St, Bengaluru, KA",29.9,12,Dec,Bengaluru
+10245,27in 4K Gaming Monitor,1,389.99,2026-01-17 17:02:00,"945 Main St, Bengaluru, KA",389.99,1,Jan,Bengaluru
+10568,USB-C Charging Cable,1,11.95,2026-07-21 14:22:00,"389 Main St, Mumbai, MH",11.95,7,Jul,Mumbai
+11114,iPhone 15,1,799.0,2026-08-21 10:53:00,"606 Main St, Kolkata, WB",799.0,8,Aug,Kolkata
+10906,Lightning Charging Cable,1,14.95,2026-12-05 14:56:00,"150 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10383,Lightning Charging Cable,2,14.95,2026-09-27 09:40:00,"255 Main St, Kolkata, WB",29.9,9,Sep,Kolkata
+10024,USB-C Charging Cable,1,11.95,2026-06-11 16:40:00,"808 Main St, Chennai, TN",11.95,6,Jun,Chennai
+10529,Apple AirPods,2,150.0,2026-01-06 11:26:00,"161 Main St, Mumbai, MH",300.0,1,Jan,Mumbai
+10966,Mechanical Keyboard,1,89.5,2026-06-10 12:14:00,"277 Main St, Pune, MH",89.5,6,Jun,Pune
+10059,USB-C Charging Cable,1,11.95,2026-01-24 13:03:00,"595 Main St, Hyderabad, TS",11.95,1,Jan,Hyderabad
+11034,Lightning Charging Cable,4,14.95,2026-03-17 17:24:00,"828 Main St, Pune, MH",59.8,3,Mar,Pune
+10918,MacBook Pro Laptop,1,1700.0,2026-12-19 19:04:00,"991 Main St, Mumbai, MH",1700.0,12,Dec,Mumbai
+10324,USB-C Charging Cable,1,11.95,2026-05-12 17:33:00,"72 Main St, Patna, BR",11.95,5,May,Patna
+10356,Lightning Charging Cable,1,14.95,2026-09-12 14:24:00,"596 Main St, Hyderabad, TS",14.95,9,Sep,Hyderabad
+11015,MacBook Pro Laptop,1,1700.0,2026-10-01 08:08:00,"646 Main St, Delhi, DL",1700.0,10,Oct,Delhi
+10661,Mechanical Keyboard,1,89.5,2026-06-03 19:53:00,"593 Main St, Mumbai, MH",89.5,6,Jun,Mumbai
+10293,27in 4K Gaming Monitor,1,389.99,2026-11-14 13:56:00,"902 Main St, Delhi, DL",389.99,11,Nov,Delhi
+10333,USB-C Charging Cable,1,11.95,2026-01-22 11:25:00,"536 Main St, Hyderabad, TS",11.95,1,Jan,Hyderabad
+11010,USB-C Charging Cable,3,11.95,2026-07-09 19:35:00,"148 Main St, Bengaluru, KA",35.849999999999994,7,Jul,Bengaluru
+10537,27in 4K Gaming Monitor,3,389.99,2026-11-16 09:48:00,"292 Main St, Bengaluru, KA",1169.97,11,Nov,Bengaluru
+10114,Lightning Charging Cable,2,14.95,2026-11-18 14:12:00,"632 Main St, Chennai, TN",29.9,11,Nov,Chennai
+10148,Bose SoundSport Headphones,1,99.99,2026-08-01 18:46:00,"153 Main St, Chennai, TN",99.99,8,Aug,Chennai
+10102,Mechanical Keyboard,2,89.5,2026-09-22 19:00:00,"887 Main St, Pune, MH",179.0,9,Sep,Pune
+10052,Wired Headphones,1,19.99,2026-11-28 11:45:00,"274 Main St, Delhi, DL",19.99,11,Nov,Delhi
+10309,Apple AirPods,1,150.0,2026-11-20 14:32:00,"459 Main St, Delhi, DL",150.0,11,Nov,Delhi
+10668,Apple AirPods,1,150.0,2026-03-22 13:38:00,"243 Main St, Mumbai, MH",150.0,3,Mar,Mumbai
+10416,Bose SoundSport Headphones,1,99.99,2026-07-28 18:29:00,"280 Main St, Hyderabad, TS",99.99,7,Jul,Hyderabad
+10391,Apple AirPods,1,150.0,2026-12-20 10:51:00,"111 Main St, Mumbai, MH",150.0,12,Dec,Mumbai
+10322,Apple AirPods,1,150.0,2026-10-01 12:28:00,"68 Main St, Delhi, DL",150.0,10,Oct,Delhi
+10653,Wired Headphones,1,19.99,2026-09-04 15:44:00,"287 Main St, Hyderabad, TS",19.99,9,Sep,Hyderabad
+10241,Lightning Charging Cable,2,14.95,2026-12-15 15:13:00,"657 Main St, Delhi, DL",29.9,12,Dec,Delhi
+10234,MacBook Pro Laptop,1,1700.0,2026-08-27 18:36:00,"285 Main St, Hyderabad, TS",1700.0,8,Aug,Hyderabad
+10055,Lightning Charging Cable,2,14.95,2026-09-02 13:23:00,"469 Main St, Pune, MH",29.9,9,Sep,Pune
+11176,USB-C Charging Cable,2,11.95,2026-08-27 13:18:00,"628 Main St, Chennai, TN",23.9,8,Aug,Chennai
+10199,Bose SoundSport Headphones,1,99.99,2026-12-03 12:08:00,"427 Main St, Hyderabad, TS",99.99,12,Dec,Hyderabad
+10110,MacBook Pro Laptop,1,1700.0,2026-02-17 11:35:00,"335 Main St, Delhi, DL",1700.0,2,Feb,Delhi
+10057,27in 4K Gaming Monitor,2,389.99,2026-02-17 17:21:00,"811 Main St, Delhi, DL",779.98,2,Feb,Delhi
+10087,Apple AirPods,1,150.0,2026-10-14 21:37:00,"388 Main St, Mumbai, MH",150.0,10,Oct,Mumbai
+10707,Apple AirPods,1,150.0,2026-05-08 17:53:00,"599 Main St, Bengaluru, KA",150.0,5,May,Bengaluru
+11023,Apple AirPods,1,150.0,2026-12-28 11:37:00,"97 Main St, Pune, MH",150.0,12,Dec,Pune
+10544,Wired Headphones,3,19.99,2026-10-16 18:34:00,"544 Main St, Bengaluru, KA",59.97,10,Oct,Bengaluru
+11175,Lightning Charging Cable,2,14.95,2026-09-20 21:19:00,"143 Main St, Bengaluru, KA",29.9,9,Sep,Bengaluru
+10742,Lightning Charging Cable,3,14.95,2026-05-12 08:16:00,"131 Main St, Bengaluru, KA",44.849999999999994,5,May,Bengaluru
+10915,USB-C Charging Cable,1,11.95,2026-08-15 17:04:00,"735 Main St, Kolkata, WB",11.95,8,Aug,Kolkata
+10874,USB-C Charging Cable,1,11.95,2026-06-20 10:32:00,"365 Main St, Delhi, DL",11.95,6,Jun,Delhi
+11147,USB-C Charging Cable,1,11.95,2026-11-07 15:53:00,"779 Main St, Kolkata, WB",11.95,11,Nov,Kolkata
+10658,Lightning Charging Cable,1,14.95,2026-06-05 15:56:00,"848 Main St, Delhi, DL",14.95,6,Jun,Delhi
+11020,MacBook Pro Laptop,2,1700.0,2026-01-10 20:31:00,"747 Main St, Bengaluru, KA",3400.0,1,Jan,Bengaluru
+10555,Lightning Charging Cable,2,14.95,2026-11-11 10:19:00,"745 Main St, Delhi, DL",29.9,11,Nov,Delhi
+10210,Wireless Mouse,3,29.99,2026-03-13 19:20:00,"290 Main St, Bengaluru, KA",89.97,3,Mar,Bengaluru
+10635,iPhone 15,1,799.0,2026-02-08 09:26:00,"752 Main St, Patna, BR",799.0,2,Feb,Patna
+10631,Lightning Charging Cable,2,14.95,2026-10-24 19:00:00,"341 Main St, Bengaluru, KA",29.9,10,Oct,Bengaluru
+10410,USB-C Charging Cable,3,11.95,2026-02-23 13:17:00,"142 Main St, Chennai, TN",35.849999999999994,2,Feb,Chennai
+11032,27in 4K Gaming Monitor,1,389.99,2026-09-22 16:58:00,"792 Main St, Pune, MH",389.99,9,Sep,Pune
+10644,Mechanical Keyboard,1,89.5,2026-05-24 12:02:00,"821 Main St, Hyderabad, TS",89.5,5,May,Hyderabad
+10466,27in 4K Gaming Monitor,3,389.99,2026-06-09 09:16:00,"626 Main St, Chennai, TN",1169.97,6,Jun,Chennai
+10406,Lightning Charging Cable,1,14.95,2026-12-23 18:04:00,"578 Main St, Delhi, DL",14.95,12,Dec,Delhi
+10454,iPhone 15,3,799.0,2026-12-14 13:54:00,"832 Main St, Mumbai, MH",2397.0,12,Dec,Mumbai
+10209,USB-C Charging Cable,2,11.95,2026-01-12 14:43:00,"423 Main St, Mumbai, MH",23.9,1,Jan,Mumbai
+10737,USB-C Charging Cable,2,11.95,2026-06-03 08:48:00,"85 Main St, Mumbai, MH",23.9,6,Jun,Mumbai
+10244,USB-C Charging Cable,1,11.95,2026-06-12 17:24:00,"693 Main St, Chennai, TN",11.95,6,Jun,Chennai
+10156,Lightning Charging Cable,1,14.95,2026-04-22 18:11:00,"94 Main St, Patna, BR",14.95,4,Apr,Patna
+11115,27in 4K Gaming Monitor,1,389.99,2026-09-16 18:36:00,"966 Main St, Delhi, DL",389.99,9,Sep,Delhi
+11043,Lightning Charging Cable,2,14.95,2026-05-12 12:25:00,"823 Main St, Bengaluru, KA",29.9,5,May,Bengaluru
+10835,USB-C Charging Cable,2,11.95,2026-08-10 14:21:00,"389 Main St, Pune, MH",23.9,8,Aug,Pune
+10276,Apple AirPods,1,150.0,2026-08-22 13:58:00,"97 Main St, Pune, MH",150.0,8,Aug,Pune
+10614,Lightning Charging Cable,2,14.95,2026-02-24 11:28:00,"275 Main St, Bengaluru, KA",29.9,2,Feb,Bengaluru
+10784,Lightning Charging Cable,2,14.95,2026-06-01 20:31:00,"686 Main St, Pune, MH",29.9,6,Jun,Pune
+10382,Bose SoundSport Headphones,1,99.99,2026-10-21 15:30:00,"281 Main St, Bengaluru, KA",99.99,10,Oct,Bengaluru
+10693,Mechanical Keyboard,1,89.5,2026-08-11 14:26:00,"374 Main St, Delhi, DL",89.5,8,Aug,Delhi
+10989,Wired Headphones,1,19.99,2026-04-21 16:58:00,"429 Main St, Kolkata, WB",19.99,4,Apr,Kolkata
+10790,USB-C Charging Cable,1,11.95,2026-12-18 15:42:00,"348 Main St, Mumbai, MH",11.95,12,Dec,Mumbai
+10200,Bose SoundSport Headphones,1,99.99,2026-11-09 21:23:00,"954 Main St, Patna, BR",99.99,11,Nov,Patna
+10491,USB-C Charging Cable,1,11.95,2026-07-01 08:21:00,"520 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10550,Wired Headphones,2,19.99,2026-11-27 21:16:00,"102 Main St, Mumbai, MH",39.98,11,Nov,Mumbai
+10463,USB-C Charging Cable,1,11.95,2026-10-06 16:28:00,"429 Main St, Delhi, DL",11.95,10,Oct,Delhi
+10731,Lightning Charging Cable,1,14.95,2026-03-08 08:46:00,"869 Main St, Bengaluru, KA",14.95,3,Mar,Bengaluru
+10980,Lightning Charging Cable,1,14.95,2026-09-18 18:28:00,"325 Main St, Mumbai, MH",14.95,9,Sep,Mumbai
+10935,Mechanical Keyboard,1,89.5,2026-03-17 11:01:00,"569 Main St, Chennai, TN",89.5,3,Mar,Chennai
+10462,USB-C Charging Cable,1,11.95,2026-09-18 19:50:00,"673 Main St, Chennai, TN",11.95,9,Sep,Chennai
+10546,Wired Headphones,2,19.99,2026-06-06 09:38:00,"919 Main St, Hyderabad, TS",39.98,6,Jun,Hyderabad
+10712,Apple AirPods,1,150.0,2026-09-09 17:58:00,"399 Main St, Bengaluru, KA",150.0,9,Sep,Bengaluru
+10433,Lightning Charging Cable,1,14.95,2026-09-26 18:30:00,"288 Main St, Bengaluru, KA",14.95,9,Sep,Bengaluru
+10260,Wired Headphones,1,19.99,2026-02-09 08:37:00,"390 Main St, Chennai, TN",19.99,2,Feb,Chennai
+10434,USB-C Charging Cable,1,11.95,2026-02-11 12:27:00,"772 Main St, Chennai, TN",11.95,2,Feb,Chennai
+10332,USB-C Charging Cable,1,11.95,2026-10-03 13:03:00,"341 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+10495,Lightning Charging Cable,1,14.95,2026-07-25 21:08:00,"361 Main St, Mumbai, MH",14.95,7,Jul,Mumbai
+10169,Lightning Charging Cable,1,14.95,2026-01-12 11:17:00,"387 Main St, Kolkata, WB",14.95,1,Jan,Kolkata
+10136,USB-C Charging Cable,1,11.95,2026-05-16 18:22:00,"354 Main St, Mumbai, MH",11.95,5,May,Mumbai
+10535,USB-C Charging Cable,1,11.95,2026-11-05 19:28:00,"427 Main St, Bengaluru, KA",11.95,11,Nov,Bengaluru
+10429,USB-C Charging Cable,1,11.95,2026-06-02 13:10:00,"176 Main St, Chennai, TN",11.95,6,Jun,Chennai
+10329,iPhone 15,1,799.0,2026-07-15 15:22:00,"298 Main St, Patna, BR",799.0,7,Jul,Patna
+10159,Lightning Charging Cable,1,14.95,2026-04-06 12:16:00,"491 Main St, Pune, MH",14.95,4,Apr,Pune
+10141,USB-C Charging Cable,1,11.95,2026-12-01 16:36:00,"690 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10869,USB-C Charging Cable,2,11.95,2026-11-01 12:13:00,"11 Main St, Hyderabad, TS",23.9,11,Nov,Hyderabad
+10315,iPhone 15,1,799.0,2026-11-25 19:21:00,"12 Main St, Pune, MH",799.0,11,Nov,Pune
+10175,Lightning Charging Cable,1,14.95,2026-09-06 13:06:00,"448 Main St, Mumbai, MH",14.95,9,Sep,Mumbai
+11103,Lightning Charging Cable,1,14.95,2026-12-23 16:41:00,"513 Main St, Pune, MH",14.95,12,Dec,Pune
+10219,USB-C Charging Cable,1,11.95,2026-09-13 19:42:00,"972 Main St, Patna, BR",11.95,9,Sep,Patna
+10221,Lightning Charging Cable,1,14.95,2026-10-23 20:12:00,"863 Main St, Bengaluru, KA",14.95,10,Oct,Bengaluru
+10266,Wired Headphones,1,19.99,2026-10-02 16:46:00,"825 Main St, Mumbai, MH",19.99,10,Oct,Mumbai
+10867,Wireless Mouse,2,29.99,2026-03-04 13:56:00,"226 Main St, Bengaluru, KA",59.98,3,Mar,Bengaluru
+10443,iPhone 15,1,799.0,2026-06-17 21:55:00,"61 Main St, Bengaluru, KA",799.0,6,Jun,Bengaluru
+10558,Bose SoundSport Headphones,1,99.99,2026-01-15 21:17:00,"355 Main St, Delhi, DL",99.99,1,Jan,Delhi
+10185,USB-C Charging Cable,1,11.95,2026-04-18 16:08:00,"566 Main St, Mumbai, MH",11.95,4,Apr,Mumbai
+10552,USB-C Charging Cable,2,11.95,2026-11-13 12:44:00,"333 Main St, Pune, MH",23.9,11,Nov,Pune
+10946,Wired Headphones,3,19.99,2026-01-05 20:28:00,"810 Main St, Delhi, DL",59.97,1,Jan,Delhi
+10902,Lightning Charging Cable,2,14.95,2026-01-28 09:23:00,"632 Main St, Patna, BR",29.9,1,Jan,Patna
+10164,Wired Headphones,1,19.99,2026-08-18 17:27:00,"971 Main St, Hyderabad, TS",19.99,8,Aug,Hyderabad
+10573,Lightning Charging Cable,1,14.95,2026-06-14 10:40:00,"20 Main St, Delhi, DL",14.95,6,Jun,Delhi
+10951,Apple AirPods,1,150.0,2026-09-28 13:40:00,"580 Main St, Bengaluru, KA",150.0,9,Sep,Bengaluru
+10157,USB-C Charging Cable,2,11.95,2026-10-07 20:36:00,"425 Main St, Hyderabad, TS",23.9,10,Oct,Hyderabad
+10886,Wired Headphones,3,19.99,2026-03-04 10:03:00,"897 Main St, Delhi, DL",59.97,3,Mar,Delhi
+10507,Lightning Charging Cable,1,14.95,2026-12-01 14:59:00,"156 Main St, Chennai, TN",14.95,12,Dec,Chennai
+11143,USB-C Charging Cable,1,11.95,2026-10-21 09:03:00,"863 Main St, Delhi, DL",11.95,10,Oct,Delhi
+10926,USB-C Charging Cable,1,11.95,2026-01-07 13:11:00,"899 Main St, Patna, BR",11.95,1,Jan,Patna
+11036,iPhone 15,1,799.0,2026-10-17 12:46:00,"223 Main St, Delhi, DL",799.0,10,Oct,Delhi
+10669,27in 4K Gaming Monitor,3,389.99,2026-03-16 15:37:00,"756 Main St, Chennai, TN",1169.97,3,Mar,Chennai
+10683,Lightning Charging Cable,1,14.95,2026-03-03 13:40:00,"189 Main St, Hyderabad, TS",14.95,3,Mar,Hyderabad
+10999,Bose SoundSport Headphones,1,99.99,2026-12-18 10:29:00,"66 Main St, Bengaluru, KA",99.99,12,Dec,Bengaluru
+10765,Lightning Charging Cable,2,14.95,2026-01-12 21:05:00,"779 Main St, Delhi, DL",29.9,1,Jan,Delhi
+10193,Bose SoundSport Headphones,3,99.99,2026-12-16 19:35:00,"972 Main St, Kolkata, WB",299.96999999999997,12,Dec,Kolkata
+10528,Lightning Charging Cable,3,14.95,2026-05-02 21:54:00,"230 Main St, Mumbai, MH",44.849999999999994,5,May,Mumbai
+10439,USB-C Charging Cable,2,11.95,2026-10-26 16:03:00,"933 Main St, Bengaluru, KA",23.9,10,Oct,Bengaluru
+10287,Lightning Charging Cable,1,14.95,2026-07-08 16:24:00,"991 Main St, Delhi, DL",14.95,7,Jul,Delhi
+10428,Wired Headphones,1,19.99,2026-12-15 19:47:00,"50 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10977,USB-C Charging Cable,1,11.95,2026-09-13 08:58:00,"652 Main St, Delhi, DL",11.95,9,Sep,Delhi
+10574,27in 4K Gaming Monitor,3,389.99,2026-09-04 10:04:00,"196 Main St, Bengaluru, KA",1169.97,9,Sep,Bengaluru
+10533,Bose SoundSport Headphones,1,99.99,2026-12-25 16:31:00,"860 Main St, Pune, MH",99.99,12,Dec,Pune
+10753,USB-C Charging Cable,2,11.95,2026-09-26 16:46:00,"934 Main St, Mumbai, MH",23.9,9,Sep,Mumbai
+10097,USB-C Charging Cable,1,11.95,2026-08-06 21:56:00,"851 Main St, Hyderabad, TS",11.95,8,Aug,Hyderabad
+11129,Mechanical Keyboard,1,89.5,2026-06-14 17:35:00,"179 Main St, Mumbai, MH",89.5,6,Jun,Mumbai
+10837,Lightning Charging Cable,1,14.95,2026-12-18 10:56:00,"611 Main St, Delhi, DL",14.95,12,Dec,Delhi
+10179,27in 4K Gaming Monitor,1,389.99,2026-12-07 14:36:00,"147 Main St, Pune, MH",389.99,12,Dec,Pune
+10032,USB-C Charging Cable,1,11.95,2026-03-27 19:56:00,"324 Main St, Mumbai, MH",11.95,3,Mar,Mumbai
+10728,Mechanical Keyboard,1,89.5,2026-11-21 13:03:00,"708 Main St, Hyderabad, TS",89.5,11,Nov,Hyderabad
+10873,USB-C Charging Cable,1,11.95,2026-09-14 11:58:00,"720 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10343,USB-C Charging Cable,1,11.95,2026-03-08 08:14:00,"839 Main St, Pune, MH",11.95,3,Mar,Pune
+11063,Wired Headphones,1,19.99,2026-11-08 11:46:00,"121 Main St, Bengaluru, KA",19.99,11,Nov,Bengaluru
+10248,Lightning Charging Cable,3,14.95,2026-12-24 21:16:00,"103 Main St, Bengaluru, KA",44.849999999999994,12,Dec,Bengaluru
+10328,USB-C Charging Cable,1,11.95,2026-09-23 13:59:00,"255 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10708,Lightning Charging Cable,1,14.95,2026-11-05 18:20:00,"668 Main St, Pune, MH",14.95,11,Nov,Pune
+10381,Wireless Mouse,2,29.99,2026-02-05 21:46:00,"529 Main St, Chennai, TN",59.98,2,Feb,Chennai
+10089,USB-C Charging Cable,1,11.95,2026-12-25 09:22:00,"638 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10619,iPhone 15,2,799.0,2026-11-13 09:47:00,"677 Main St, Mumbai, MH",1598.0,11,Nov,Mumbai
+10554,Wired Headphones,1,19.99,2026-08-23 21:28:00,"584 Main St, Delhi, DL",19.99,8,Aug,Delhi
+10979,Wireless Mouse,1,29.99,2026-08-21 20:01:00,"668 Main St, Mumbai, MH",29.99,8,Aug,Mumbai
+10870,Wired Headphones,1,19.99,2026-12-14 13:04:00,"545 Main St, Kolkata, WB",19.99,12,Dec,Kolkata
+11051,iPhone 15,3,799.0,2026-11-23 13:41:00,"567 Main St, Chennai, TN",2397.0,11,Nov,Chennai
+10320,Wireless Mouse,1,29.99,2026-04-05 08:28:00,"343 Main St, Hyderabad, TS",29.99,4,Apr,Hyderabad
+10482,27in 4K Gaming Monitor,1,389.99,2026-10-06 09:29:00,"277 Main St, Bengaluru, KA",389.99,10,Oct,Bengaluru
+10630,Apple AirPods,3,150.0,2026-04-10 21:36:00,"65 Main St, Mumbai, MH",450.0,4,Apr,Mumbai
+10585,MacBook Pro Laptop,1,1700.0,2026-09-10 19:04:00,"586 Main St, Mumbai, MH",1700.0,9,Sep,Mumbai
+10353,USB-C Charging Cable,1,11.95,2026-10-05 11:41:00,"258 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+10603,Wired Headphones,2,19.99,2026-03-10 11:04:00,"983 Main St, Mumbai, MH",39.98,3,Mar,Mumbai
+10615,Lightning Charging Cable,2,14.95,2026-11-13 18:07:00,"531 Main St, Bengaluru, KA",29.9,11,Nov,Bengaluru
+10359,USB-C Charging Cable,1,11.95,2026-12-17 16:44:00,"711 Main St, Mumbai, MH",11.95,12,Dec,Mumbai
+10530,Mechanical Keyboard,1,89.5,2026-11-28 19:33:00,"632 Main St, Mumbai, MH",89.5,11,Nov,Mumbai
+10011,Apple AirPods,1,150.0,2026-01-23 17:07:00,"628 Main St, Hyderabad, TS",150.0,1,Jan,Hyderabad
+10597,Wireless Mouse,2,29.99,2026-10-10 15:06:00,"752 Main St, Mumbai, MH",59.98,10,Oct,Mumbai
+10414,Apple AirPods,1,150.0,2026-09-18 16:12:00,"385 Main St, Delhi, DL",150.0,9,Sep,Delhi
+10436,Apple AirPods,1,150.0,2026-10-18 10:05:00,"409 Main St, Hyderabad, TS",150.0,10,Oct,Hyderabad
+10060,27in 4K Gaming Monitor,2,389.99,2026-05-12 12:12:00,"871 Main St, Mumbai, MH",779.98,5,May,Mumbai
+10311,USB-C Charging Cable,1,11.95,2026-07-07 19:24:00,"233 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10064,Wired Headphones,1,19.99,2026-06-16 12:17:00,"139 Main St, Hyderabad, TS",19.99,6,Jun,Hyderabad
+10299,27in 4K Gaming Monitor,1,389.99,2026-09-06 12:35:00,"922 Main St, Delhi, DL",389.99,9,Sep,Delhi
+10351,Lightning Charging Cable,4,14.95,2026-08-25 08:43:00,"951 Main St, Chennai, TN",59.8,8,Aug,Chennai
+10717,Lightning Charging Cable,3,14.95,2026-11-09 08:31:00,"875 Main St, Pune, MH",44.849999999999994,11,Nov,Pune
+10905,USB-C Charging Cable,1,11.95,2026-07-19 12:40:00,"542 Main St, Mumbai, MH",11.95,7,Jul,Mumbai
+10674,Lightning Charging Cable,1,14.95,2026-08-07 16:21:00,"848 Main St, Patna, BR",14.95,8,Aug,Patna
+10709,Lightning Charging Cable,1,14.95,2026-04-01 15:07:00,"116 Main St, Delhi, DL",14.95,4,Apr,Delhi
+10368,Lightning Charging Cable,1,14.95,2026-12-27 19:30:00,"29 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10465,iPhone 15,3,799.0,2026-12-01 15:33:00,"649 Main St, Delhi, DL",2397.0,12,Dec,Delhi
+10807,USB-C Charging Cable,1,11.95,2026-12-09 09:32:00,"296 Main St, Chennai, TN",11.95,12,Dec,Chennai
+10592,Apple AirPods,1,150.0,2026-09-26 15:25:00,"775 Main St, Mumbai, MH",150.0,9,Sep,Mumbai
+10362,USB-C Charging Cable,2,11.95,2026-09-24 18:12:00,"959 Main St, Mumbai, MH",23.9,9,Sep,Mumbai
+10267,27in 4K Gaming Monitor,2,389.99,2026-10-15 20:16:00,"777 Main St, Delhi, DL",779.98,10,Oct,Delhi
+10880,27in 4K Gaming Monitor,1,389.99,2026-04-13 17:04:00,"100 Main St, Hyderabad, TS",389.99,4,Apr,Hyderabad
+11135,Wireless Mouse,1,29.99,2026-10-20 15:27:00,"679 Main St, Mumbai, MH",29.99,10,Oct,Mumbai
+11162,MacBook Pro Laptop,2,1700.0,2026-03-12 19:20:00,"697 Main St, Mumbai, MH",3400.0,3,Mar,Mumbai
+11190,MacBook Pro Laptop,2,1700.0,2026-10-22 13:57:00,"173 Main St, Delhi, DL",3400.0,10,Oct,Delhi
+10992,USB-C Charging Cable,1,11.95,2026-10-21 09:47:00,"570 Main St, Hyderabad, TS",11.95,10,Oct,Hyderabad
+10576,USB-C Charging Cable,3,11.95,2026-12-21 10:00:00,"24 Main St, Mumbai, MH",35.849999999999994,12,Dec,Mumbai
+10755,27in 4K Gaming Monitor,2,389.99,2026-03-05 15:57:00,"589 Main St, Patna, BR",779.98,3,Mar,Patna
+11128,27in 4K Gaming Monitor,2,389.99,2026-06-27 17:39:00,"647 Main St, Pune, MH",779.98,6,Jun,Pune
+10988,Lightning Charging Cable,1,14.95,2026-07-11 12:14:00,"375 Main St, Chennai, TN",14.95,7,Jul,Chennai
+10271,27in 4K Gaming Monitor,2,389.99,2026-11-07 12:11:00,"854 Main St, Delhi, DL",779.98,11,Nov,Delhi
+11068,USB-C Charging Cable,2,11.95,2026-02-20 13:42:00,"640 Main St, Delhi, DL",23.9,2,Feb,Delhi
+10084,Apple AirPods,1,150.0,2026-02-26 11:17:00,"123 Main St, Delhi, DL",150.0,2,Feb,Delhi
+10130,Wired Headphones,2,19.99,2026-08-09 11:26:00,"84 Main St, Pune, MH",39.98,8,Aug,Pune
+10637,USB-C Charging Cable,1,11.95,2026-08-16 12:35:00,"390 Main St, Bengaluru, KA",11.95,8,Aug,Bengaluru
+10908,27in 4K Gaming Monitor,2,389.99,2026-06-02 12:25:00,"148 Main St, Mumbai, MH",779.98,6,Jun,Mumbai
+10917,MacBook Pro Laptop,2,1700.0,2026-05-23 09:40:00,"808 Main St, Hyderabad, TS",3400.0,5,May,Hyderabad
+10448,USB-C Charging Cable,3,11.95,2026-10-14 19:10:00,"411 Main St, Delhi, DL",35.849999999999994,10,Oct,Delhi
+10261,Lightning Charging Cable,2,14.95,2026-09-04 10:00:00,"82 Main St, Chennai, TN",29.9,9,Sep,Chennai
+10756,USB-C Charging Cable,1,11.95,2026-11-13 12:38:00,"53 Main St, Delhi, DL",11.95,11,Nov,Delhi
+11079,Mechanical Keyboard,1,89.5,2026-04-22 11:17:00,"564 Main St, Pune, MH",89.5,4,Apr,Pune
+10895,27in 4K Gaming Monitor,1,389.99,2026-10-14 16:22:00,"404 Main St, Bengaluru, KA",389.99,10,Oct,Bengaluru
+10498,Apple AirPods,1,150.0,2026-02-01 08:35:00,"266 Main St, Bengaluru, KA",150.0,2,Feb,Bengaluru
+10139,Wired Headphones,1,19.99,2026-06-28 17:42:00,"547 Main St, Bengaluru, KA",19.99,6,Jun,Bengaluru
+10942,27in 4K Gaming Monitor,3,389.99,2026-08-28 15:42:00,"406 Main St, Mumbai, MH",1169.97,8,Aug,Mumbai
+10559,Bose SoundSport Headphones,1,99.99,2026-10-21 18:03:00,"858 Main St, Delhi, DL",99.99,10,Oct,Delhi
+10823,Lightning Charging Cable,1,14.95,2026-06-03 17:15:00,"334 Main St, Delhi, DL",14.95,6,Jun,Delhi
+10421,Apple AirPods,1,150.0,2026-11-01 14:07:00,"85 Main St, Delhi, DL",150.0,11,Nov,Delhi
+10140,USB-C Charging Cable,1,11.95,2026-12-20 12:12:00,"435 Main St, Hyderabad, TS",11.95,12,Dec,Hyderabad
+10939,USB-C Charging Cable,1,11.95,2026-02-20 12:37:00,"935 Main St, Kolkata, WB",11.95,2,Feb,Kolkata
+11113,USB-C Charging Cable,1,11.95,2026-04-13 13:32:00,"175 Main St, Pune, MH",11.95,4,Apr,Pune
+10225,Wired Headphones,2,19.99,2026-05-12 11:53:00,"663 Main St, Delhi, DL",39.98,5,May,Delhi
+10334,Wireless Mouse,3,29.99,2026-02-14 19:39:00,"859 Main St, Pune, MH",89.97,2,Feb,Pune
+10275,Wired Headphones,2,19.99,2026-08-26 14:41:00,"284 Main St, Bengaluru, KA",39.98,8,Aug,Bengaluru
+10290,Lightning Charging Cable,3,14.95,2026-09-23 08:57:00,"722 Main St, Bengaluru, KA",44.849999999999994,9,Sep,Bengaluru
+10425,Apple AirPods,2,150.0,2026-01-05 20:43:00,"652 Main St, Delhi, DL",300.0,1,Jan,Delhi
+10645,USB-C Charging Cable,3,11.95,2026-02-19 20:33:00,"991 Main St, Hyderabad, TS",35.849999999999994,2,Feb,Hyderabad
+10377,Apple AirPods,1,150.0,2026-11-01 12:23:00,"142 Main St, Chennai, TN",150.0,11,Nov,Chennai
+10584,Apple AirPods,1,150.0,2026-05-16 18:03:00,"37 Main St, Delhi, DL",150.0,5,May,Delhi
+11073,Lightning Charging Cable,1,14.95,2026-01-28 19:49:00,"935 Main St, Pune, MH",14.95,1,Jan,Pune
+11067,Lightning Charging Cable,3,14.95,2026-04-11 19:04:00,"831 Main St, Bengaluru, KA",44.849999999999994,4,Apr,Bengaluru
+10768,MacBook Pro Laptop,1,1700.0,2026-11-12 20:51:00,"719 Main St, Mumbai, MH",1700.0,11,Nov,Mumbai
+10718,USB-C Charging Cable,4,11.95,2026-12-07 10:58:00,"943 Main St, Bengaluru, KA",47.8,12,Dec,Bengaluru
+10591,Apple AirPods,2,150.0,2026-03-04 21:11:00,"238 Main St, Patna, BR",300.0,3,Mar,Patna
+10468,iPhone 15,1,799.0,2026-11-16 10:42:00,"365 Main St, Bengaluru, KA",799.0,11,Nov,Bengaluru
+10524,Lightning Charging Cable,1,14.95,2026-11-21 12:35:00,"952 Main St, Hyderabad, TS",14.95,11,Nov,Hyderabad
+10606,USB-C Charging Cable,2,11.95,2026-07-04 18:03:00,"851 Main St, Mumbai, MH",23.9,7,Jul,Mumbai
+10997,Wired Headphones,2,19.99,2026-12-16 14:35:00,"652 Main St, Pune, MH",39.98,12,Dec,Pune
+10651,Lightning Charging Cable,1,14.95,2026-02-18 08:51:00,"682 Main St, Pune, MH",14.95,2,Feb,Pune
+11189,USB-C Charging Cable,1,11.95,2026-05-03 18:20:00,"68 Main St, Delhi, DL",11.95,5,May,Delhi
+10487,Lightning Charging Cable,2,14.95,2026-01-23 18:58:00,"722 Main St, Bengaluru, KA",29.9,1,Jan,Bengaluru
+10040,USB-C Charging Cable,1,11.95,2026-07-16 11:09:00,"29 Main St, Mumbai, MH",11.95,7,Jul,Mumbai
+10031,USB-C Charging Cable,2,11.95,2026-09-11 13:18:00,"726 Main St, Pune, MH",23.9,9,Sep,Pune
+10243,Lightning Charging Cable,3,14.95,2026-12-07 12:34:00,"676 Main St, Delhi, DL",44.849999999999994,12,Dec,Delhi
+10672,USB-C Charging Cable,2,11.95,2026-12-03 13:02:00,"786 Main St, Chennai, TN",23.9,12,Dec,Chennai
+10137,Wired Headphones,1,19.99,2026-08-22 14:20:00,"540 Main St, Kolkata, WB",19.99,8,Aug,Kolkata
+11148,Lightning Charging Cable,1,14.95,2026-10-17 14:23:00,"187 Main St, Mumbai, MH",14.95,10,Oct,Mumbai
+10732,Wireless Mouse,3,29.99,2026-11-18 21:24:00,"195 Main St, Mumbai, MH",89.97,11,Nov,Mumbai
+10004,Mechanical Keyboard,1,89.5,2026-09-01 19:55:00,"792 Main St, Bengaluru, KA",89.5,9,Sep,Bengaluru
+10618,Wired Headphones,1,19.99,2026-05-27 15:18:00,"304 Main St, Delhi, DL",19.99,5,May,Delhi
+10831,Apple AirPods,1,150.0,2026-04-10 10:43:00,"600 Main St, Bengaluru, KA",150.0,4,Apr,Bengaluru
+10810,Wired Headphones,1,19.99,2026-02-27 19:18:00,"752 Main St, Mumbai, MH",19.99,2,Feb,Mumbai
+11053,Mechanical Keyboard,1,89.5,2026-12-01 19:19:00,"467 Main St, Bengaluru, KA",89.5,12,Dec,Bengaluru
+10758,USB-C Charging Cable,1,11.95,2026-08-25 18:16:00,"132 Main St, Mumbai, MH",11.95,8,Aug,Mumbai
+10480,Wired Headphones,1,19.99,2026-08-06 10:35:00,"861 Main St, Mumbai, MH",19.99,8,Aug,Mumbai
+10947,MacBook Pro Laptop,1,1700.0,2026-03-20 11:46:00,"47 Main St, Hyderabad, TS",1700.0,3,Mar,Hyderabad
+10695,27in 4K Gaming Monitor,1,389.99,2026-02-24 08:13:00,"362 Main St, Delhi, DL",389.99,2,Feb,Delhi
+10813,Lightning Charging Cable,1,14.95,2026-03-01 08:04:00,"32 Main St, Chennai, TN",14.95,3,Mar,Chennai
+10006,USB-C Charging Cable,1,11.95,2026-03-15 10:30:00,"549 Main St, Hyderabad, TS",11.95,3,Mar,Hyderabad
+10101,MacBook Pro Laptop,2,1700.0,2026-01-22 20:56:00,"210 Main St, Delhi, DL",3400.0,1,Jan,Delhi
+10850,iPhone 15,1,799.0,2026-09-15 16:17:00,"217 Main St, Pune, MH",799.0,9,Sep,Pune
+10520,Wired Headphones,1,19.99,2026-03-02 13:43:00,"354 Main St, Kolkata, WB",19.99,3,Mar,Kolkata
+11059,USB-C Charging Cable,1,11.95,2026-07-17 19:22:00,"768 Main St, Chennai, TN",11.95,7,Jul,Chennai
+10858,Mechanical Keyboard,1,89.5,2026-07-14 17:52:00,"552 Main St, Chennai, TN",89.5,7,Jul,Chennai
+10746,USB-C Charging Cable,1,11.95,2026-12-03 13:39:00,"694 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10395,Wired Headphones,3,19.99,2026-06-27 09:53:00,"731 Main St, Kolkata, WB",59.97,6,Jun,Kolkata
+10622,Lightning Charging Cable,1,14.95,2026-04-22 21:27:00,"640 Main St, Pune, MH",14.95,4,Apr,Pune
+10228,Wired Headphones,2,19.99,2026-06-18 18:43:00,"711 Main St, Chennai, TN",39.98,6,Jun,Chennai
+10846,Wired Headphones,1,19.99,2026-07-07 21:15:00,"55 Main St, Mumbai, MH",19.99,7,Jul,Mumbai
+11033,Wired Headphones,1,19.99,2026-04-08 15:20:00,"615 Main St, Mumbai, MH",19.99,4,Apr,Mumbai
+10655,MacBook Pro Laptop,1,1700.0,2026-07-01 15:30:00,"583 Main St, Pune, MH",1700.0,7,Jul,Pune
+10399,USB-C Charging Cable,3,11.95,2026-10-18 08:26:00,"588 Main St, Delhi, DL",35.849999999999994,10,Oct,Delhi
+10067,Bose SoundSport Headphones,1,99.99,2026-03-28 21:30:00,"553 Main St, Hyderabad, TS",99.99,3,Mar,Hyderabad
+10068,USB-C Charging Cable,1,11.95,2026-11-14 11:13:00,"115 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10378,Lightning Charging Cable,1,14.95,2026-01-23 15:53:00,"64 Main St, Pune, MH",14.95,1,Jan,Pune
+10212,Wired Headphones,2,19.99,2026-10-13 15:39:00,"262 Main St, Bengaluru, KA",39.98,10,Oct,Bengaluru
+10013,Apple AirPods,1,150.0,2026-11-02 18:13:00,"378 Main St, Delhi, DL",150.0,11,Nov,Delhi
+11071,Lightning Charging Cable,1,14.95,2026-05-07 10:39:00,"502 Main St, Pune, MH",14.95,5,May,Pune
+10300,Bose SoundSport Headphones,1,99.99,2026-02-13 12:12:00,"161 Main St, Delhi, DL",99.99,2,Feb,Delhi
+10523,Lightning Charging Cable,3,14.95,2026-12-03 16:09:00,"867 Main St, Hyderabad, TS",44.849999999999994,12,Dec,Hyderabad
+10863,USB-C Charging Cable,1,11.95,2026-08-02 16:16:00,"895 Main St, Mumbai, MH",11.95,8,Aug,Mumbai
+11086,USB-C Charging Cable,2,11.95,2026-07-17 18:18:00,"556 Main St, Delhi, DL",23.9,7,Jul,Delhi
+10827,USB-C Charging Cable,1,11.95,2026-06-22 20:24:00,"336 Main St, Delhi, DL",11.95,6,Jun,Delhi
+11180,USB-C Charging Cable,2,11.95,2026-08-23 10:00:00,"858 Main St, Hyderabad, TS",23.9,8,Aug,Hyderabad
+11149,USB-C Charging Cable,1,11.95,2026-11-12 21:03:00,"251 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10363,27in 4K Gaming Monitor,2,389.99,2026-07-28 10:52:00,"97 Main St, Hyderabad, TS",779.98,7,Jul,Hyderabad
+11084,Lightning Charging Cable,1,14.95,2026-11-16 15:17:00,"823 Main St, Hyderabad, TS",14.95,11,Nov,Hyderabad
+10472,MacBook Pro Laptop,1,1700.0,2026-12-13 17:33:00,"980 Main St, Bengaluru, KA",1700.0,12,Dec,Bengaluru
+10047,MacBook Pro Laptop,1,1700.0,2026-05-05 12:31:00,"365 Main St, Mumbai, MH",1700.0,5,May,Mumbai
+10582,Wired Headphones,1,19.99,2026-12-03 21:40:00,"61 Main St, Delhi, DL",19.99,12,Dec,Delhi
+10662,Wired Headphones,1,19.99,2026-12-12 21:05:00,"847 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10274,iPhone 15,1,799.0,2026-12-19 16:52:00,"835 Main St, Pune, MH",799.0,12,Dec,Pune
+10527,Lightning Charging Cable,1,14.95,2026-07-16 11:55:00,"279 Main St, Hyderabad, TS",14.95,7,Jul,Hyderabad
+10238,27in 4K Gaming Monitor,1,389.99,2026-01-19 15:21:00,"119 Main St, Patna, BR",389.99,1,Jan,Patna
+10762,USB-C Charging Cable,1,11.95,2026-05-25 14:28:00,"418 Main St, Kolkata, WB",11.95,5,May,Kolkata
+10003,iPhone 15,2,799.0,2026-10-11 08:12:00,"601 Main St, Delhi, DL",1598.0,10,Oct,Delhi
+10007,Lightning Charging Cable,1,14.95,2026-01-15 08:59:00,"744 Main St, Hyderabad, TS",14.95,1,Jan,Hyderabad
+10312,Bose SoundSport Headphones,1,99.99,2026-02-06 15:55:00,"52 Main St, Mumbai, MH",99.99,2,Feb,Mumbai
+11040,Lightning Charging Cable,1,14.95,2026-05-13 19:58:00,"552 Main St, Hyderabad, TS",14.95,5,May,Hyderabad
+10364,Lightning Charging Cable,1,14.95,2026-08-15 12:07:00,"322 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+11101,Bose SoundSport Headphones,1,99.99,2026-01-25 20:50:00,"579 Main St, Pune, MH",99.99,1,Jan,Pune
+10216,USB-C Charging Cable,3,11.95,2026-04-23 16:35:00,"145 Main St, Hyderabad, TS",35.849999999999994,4,Apr,Hyderabad
+10899,Lightning Charging Cable,1,14.95,2026-01-06 08:55:00,"346 Main St, Bengaluru, KA",14.95,1,Jan,Bengaluru
+10028,iPhone 15,1,799.0,2026-08-14 17:20:00,"531 Main St, Mumbai, MH",799.0,8,Aug,Mumbai
+11169,27in 4K Gaming Monitor,4,389.99,2026-01-28 14:20:00,"628 Main St, Mumbai, MH",1559.96,1,Jan,Mumbai
+10875,Wireless Mouse,1,29.99,2026-01-03 20:49:00,"635 Main St, Mumbai, MH",29.99,1,Jan,Mumbai
+10671,Lightning Charging Cable,1,14.95,2026-03-15 10:19:00,"374 Main St, Patna, BR",14.95,3,Mar,Patna
+10932,Apple AirPods,1,150.0,2026-11-04 19:24:00,"73 Main St, Mumbai, MH",150.0,11,Nov,Mumbai
+10483,Lightning Charging Cable,1,14.95,2026-07-02 16:00:00,"414 Main St, Mumbai, MH",14.95,7,Jul,Mumbai
+10928,Lightning Charging Cable,1,14.95,2026-08-16 15:58:00,"451 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+10948,Lightning Charging Cable,2,14.95,2026-12-03 17:37:00,"34 Main St, Mumbai, MH",29.9,12,Dec,Mumbai
+10549,Apple AirPods,1,150.0,2026-08-12 13:13:00,"371 Main St, Bengaluru, KA",150.0,8,Aug,Bengaluru
+10355,iPhone 15,1,799.0,2026-02-05 13:25:00,"949 Main St, Mumbai, MH",799.0,2,Feb,Mumbai
+11061,iPhone 15,1,799.0,2026-11-20 08:31:00,"680 Main St, Mumbai, MH",799.0,11,Nov,Mumbai
+10424,MacBook Pro Laptop,3,1700.0,2026-08-06 21:42:00,"942 Main St, Mumbai, MH",5100.0,8,Aug,Mumbai
+10257,USB-C Charging Cable,1,11.95,2026-12-18 17:57:00,"845 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10292,27in 4K Gaming Monitor,2,389.99,2026-01-12 09:51:00,"151 Main St, Delhi, DL",779.98,1,Jan,Delhi
+10026,Wired Headphones,1,19.99,2026-11-02 11:52:00,"504 Main St, Delhi, DL",19.99,11,Nov,Delhi
+10337,Lightning Charging Cable,1,14.95,2026-11-10 20:04:00,"519 Main St, Chennai, TN",14.95,11,Nov,Chennai
+10412,USB-C Charging Cable,2,11.95,2026-12-20 13:09:00,"92 Main St, Mumbai, MH",23.9,12,Dec,Mumbai
+10048,Lightning Charging Cable,2,14.95,2026-08-03 17:49:00,"63 Main St, Delhi, DL",29.9,8,Aug,Delhi
+10319,USB-C Charging Cable,1,11.95,2026-03-03 10:02:00,"25 Main St, Kolkata, WB",11.95,3,Mar,Kolkata
+10107,Apple AirPods,1,150.0,2026-07-08 11:33:00,"77 Main St, Bengaluru, KA",150.0,7,Jul,Bengaluru
+10817,USB-C Charging Cable,1,11.95,2026-09-23 10:39:00,"15 Main St, Kolkata, WB",11.95,9,Sep,Kolkata
+10056,Bose SoundSport Headphones,1,99.99,2026-12-03 10:14:00,"467 Main St, Hyderabad, TS",99.99,12,Dec,Hyderabad
+10536,USB-C Charging Cable,2,11.95,2026-12-02 20:06:00,"907 Main St, Mumbai, MH",23.9,12,Dec,Mumbai
+10214,Apple AirPods,2,150.0,2026-04-26 13:53:00,"721 Main St, Bengaluru, KA",300.0,4,Apr,Bengaluru
+10121,USB-C Charging Cable,1,11.95,2026-11-01 18:50:00,"762 Main St, Kolkata, WB",11.95,11,Nov,Kolkata
+11081,iPhone 15,2,799.0,2026-11-10 18:47:00,"124 Main St, Mumbai, MH",1598.0,11,Nov,Mumbai
+10431,Bose SoundSport Headphones,1,99.99,2026-03-23 18:49:00,"651 Main St, Mumbai, MH",99.99,3,Mar,Mumbai
+10534,USB-C Charging Cable,1,11.95,2026-08-12 10:24:00,"81 Main St, Delhi, DL",11.95,8,Aug,Delhi
+10073,USB-C Charging Cable,1,11.95,2026-01-15 08:10:00,"593 Main St, Pune, MH",11.95,1,Jan,Pune
+10970,MacBook Pro Laptop,1,1700.0,2026-07-07 10:32:00,"610 Main St, Mumbai, MH",1700.0,7,Jul,Mumbai
+11019,27in 4K Gaming Monitor,1,389.99,2026-12-01 10:31:00,"615 Main St, Pune, MH",389.99,12,Dec,Pune
+10632,USB-C Charging Cable,3,11.95,2026-12-26 10:02:00,"845 Main St, Mumbai, MH",35.849999999999994,12,Dec,Mumbai
+10964,MacBook Pro Laptop,1,1700.0,2026-06-15 17:02:00,"65 Main St, Bengaluru, KA",1700.0,6,Jun,Bengaluru
+10913,Wired Headphones,1,19.99,2026-09-18 10:05:00,"207 Main St, Pune, MH",19.99,9,Sep,Pune
+10803,Lightning Charging Cable,2,14.95,2026-09-23 11:28:00,"896 Main St, Bengaluru, KA",29.9,9,Sep,Bengaluru
+10567,Apple AirPods,2,150.0,2026-06-04 13:51:00,"203 Main St, Chennai, TN",300.0,6,Jun,Chennai
+10729,Lightning Charging Cable,3,14.95,2026-04-08 08:47:00,"719 Main St, Delhi, DL",44.849999999999994,4,Apr,Delhi
+10747,Lightning Charging Cable,3,14.95,2026-06-02 21:14:00,"165 Main St, Bengaluru, KA",44.849999999999994,6,Jun,Bengaluru
+10515,Lightning Charging Cable,1,14.95,2026-01-03 14:36:00,"395 Main St, Mumbai, MH",14.95,1,Jan,Mumbai
+10326,USB-C Charging Cable,1,11.95,2026-10-04 21:12:00,"570 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+10945,Lightning Charging Cable,1,14.95,2026-04-18 18:26:00,"248 Main St, Chennai, TN",14.95,4,Apr,Chennai
+10317,USB-C Charging Cable,1,11.95,2026-06-28 17:03:00,"277 Main St, Mumbai, MH",11.95,6,Jun,Mumbai
+10812,USB-C Charging Cable,4,11.95,2026-11-09 11:00:00,"491 Main St, Mumbai, MH",47.8,11,Nov,Mumbai
+10847,MacBook Pro Laptop,1,1700.0,2026-02-20 15:54:00,"513 Main St, Delhi, DL",1700.0,2,Feb,Delhi
+10542,USB-C Charging Cable,1,11.95,2026-09-15 18:29:00,"337 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10702,Wired Headphones,1,19.99,2026-01-10 09:38:00,"990 Main St, Chennai, TN",19.99,1,Jan,Chennai
+11035,27in 4K Gaming Monitor,1,389.99,2026-02-15 10:27:00,"548 Main St, Hyderabad, TS",389.99,2,Feb,Hyderabad
+10766,USB-C Charging Cable,1,11.95,2026-08-17 10:05:00,"98 Main St, Kolkata, WB",11.95,8,Aug,Kolkata
+10561,Wired Headphones,1,19.99,2026-10-15 08:49:00,"224 Main St, Mumbai, MH",19.99,10,Oct,Mumbai
+10061,USB-C Charging Cable,2,11.95,2026-06-18 13:58:00,"287 Main St, Bengaluru, KA",23.9,6,Jun,Bengaluru
+10740,27in 4K Gaming Monitor,1,389.99,2026-06-02 12:50:00,"158 Main St, Delhi, DL",389.99,6,Jun,Delhi
+10093,USB-C Charging Cable,2,11.95,2026-11-12 19:40:00,"798 Main St, Pune, MH",23.9,11,Nov,Pune
+10877,Apple AirPods,1,150.0,2026-10-09 16:40:00,"676 Main St, Pune, MH",150.0,10,Oct,Pune
+10713,iPhone 15,1,799.0,2026-07-08 08:54:00,"253 Main St, Delhi, DL",799.0,7,Jul,Delhi
+10352,Apple AirPods,1,150.0,2026-11-11 17:06:00,"961 Main St, Patna, BR",150.0,11,Nov,Patna
+10954,USB-C Charging Cable,1,11.95,2026-12-07 17:43:00,"366 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10281,Wired Headphones,1,19.99,2026-12-08 20:36:00,"451 Main St, Chennai, TN",19.99,12,Dec,Chennai
+11089,Wired Headphones,1,19.99,2026-12-25 10:12:00,"345 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10423,USB-C Charging Cable,3,11.95,2026-02-08 12:44:00,"541 Main St, Pune, MH",35.849999999999994,2,Feb,Pune
+10360,27in 4K Gaming Monitor,1,389.99,2026-09-24 18:18:00,"994 Main St, Pune, MH",389.99,9,Sep,Pune
+10494,Bose SoundSport Headphones,1,99.99,2026-03-07 18:43:00,"637 Main St, Pune, MH",99.99,3,Mar,Pune
+10562,Lightning Charging Cable,1,14.95,2026-04-25 16:00:00,"201 Main St, Mumbai, MH",14.95,4,Apr,Mumbai
+10851,27in 4K Gaming Monitor,3,389.99,2026-02-21 21:51:00,"938 Main St, Mumbai, MH",1169.97,2,Feb,Mumbai
+10589,Lightning Charging Cable,1,14.95,2026-03-17 10:20:00,"659 Main St, Mumbai, MH",14.95,3,Mar,Mumbai
+11091,USB-C Charging Cable,2,11.95,2026-12-02 08:45:00,"931 Main St, Bengaluru, KA",23.9,12,Dec,Bengaluru
+10183,Apple AirPods,1,150.0,2026-12-08 08:01:00,"559 Main St, Bengaluru, KA",150.0,12,Dec,Bengaluru
+11085,Lightning Charging Cable,1,14.95,2026-12-28 14:37:00,"634 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10459,Lightning Charging Cable,1,14.95,2026-01-26 18:05:00,"631 Main St, Kolkata, WB",14.95,1,Jan,Kolkata
+10111,Lightning Charging Cable,1,14.95,2026-05-08 21:17:00,"855 Main St, Bengaluru, KA",14.95,5,May,Bengaluru
+10371,Lightning Charging Cable,1,14.95,2026-02-14 15:42:00,"802 Main St, Pune, MH",14.95,2,Feb,Pune
+10240,Wired Headphones,2,19.99,2026-03-22 11:35:00,"957 Main St, Pune, MH",39.98,3,Mar,Pune
+11106,Lightning Charging Cable,1,14.95,2026-03-21 20:05:00,"437 Main St, Pune, MH",14.95,3,Mar,Pune
+11139,USB-C Charging Cable,1,11.95,2026-07-19 16:10:00,"914 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10931,Bose SoundSport Headphones,4,99.99,2026-03-04 15:33:00,"235 Main St, Mumbai, MH",399.96,3,Mar,Mumbai
+10205,Apple AirPods,1,150.0,2026-09-18 13:02:00,"691 Main St, Patna, BR",150.0,9,Sep,Patna
+10824,Bose SoundSport Headphones,1,99.99,2026-06-22 09:58:00,"834 Main St, Bengaluru, KA",99.99,6,Jun,Bengaluru
+10262,Mechanical Keyboard,1,89.5,2026-12-26 10:19:00,"525 Main St, Bengaluru, KA",89.5,12,Dec,Bengaluru
+10595,iPhone 15,1,799.0,2026-12-07 20:44:00,"440 Main St, Bengaluru, KA",799.0,12,Dec,Bengaluru
+10666,Lightning Charging Cable,1,14.95,2026-03-21 11:39:00,"297 Main St, Chennai, TN",14.95,3,Mar,Chennai
+10856,Apple AirPods,1,150.0,2026-04-03 14:48:00,"338 Main St, Mumbai, MH",150.0,4,Apr,Mumbai
+10845,Apple AirPods,1,150.0,2026-03-16 10:49:00,"634 Main St, Mumbai, MH",150.0,3,Mar,Mumbai
+10486,Apple AirPods,1,150.0,2026-12-09 17:16:00,"329 Main St, Delhi, DL",150.0,12,Dec,Delhi
+10184,Wired Headphones,1,19.99,2026-11-08 15:15:00,"405 Main St, Hyderabad, TS",19.99,11,Nov,Hyderabad
+10138,27in 4K Gaming Monitor,1,389.99,2026-10-22 16:20:00,"168 Main St, Chennai, TN",389.99,10,Oct,Chennai
+11172,USB-C Charging Cable,3,11.95,2026-12-02 21:02:00,"858 Main St, Pune, MH",35.849999999999994,12,Dec,Pune
+10724,Wired Headphones,1,19.99,2026-10-28 15:09:00,"82 Main St, Pune, MH",19.99,10,Oct,Pune
+11069,Bose SoundSport Headphones,1,99.99,2026-06-15 08:47:00,"392 Main St, Delhi, DL",99.99,6,Jun,Delhi
+10081,MacBook Pro Laptop,1,1700.0,2026-11-21 12:57:00,"339 Main St, Bengaluru, KA",1700.0,11,Nov,Bengaluru
+10514,Wired Headphones,3,19.99,2026-11-11 14:21:00,"298 Main St, Delhi, DL",59.97,11,Nov,Delhi
+11098,MacBook Pro Laptop,1,1700.0,2026-03-14 10:26:00,"675 Main St, Pune, MH",1700.0,3,Mar,Pune
+10779,MacBook Pro Laptop,1,1700.0,2026-10-05 12:16:00,"880 Main St, Bengaluru, KA",1700.0,10,Oct,Bengaluru
+10030,USB-C Charging Cable,1,11.95,2026-01-22 17:52:00,"926 Main St, Chennai, TN",11.95,1,Jan,Chennai
+11094,Bose SoundSport Headphones,1,99.99,2026-08-03 21:37:00,"156 Main St, Bengaluru, KA",99.99,8,Aug,Bengaluru
+10166,Apple AirPods,3,150.0,2026-11-02 12:34:00,"105 Main St, Delhi, DL",450.0,11,Nov,Delhi
+10308,Lightning Charging Cable,1,14.95,2026-05-25 20:07:00,"665 Main St, Hyderabad, TS",14.95,5,May,Hyderabad
+10781,Wired Headphones,1,19.99,2026-10-08 19:25:00,"512 Main St, Kolkata, WB",19.99,10,Oct,Kolkata
+10739,USB-C Charging Cable,1,11.95,2026-07-06 14:24:00,"796 Main St, Hyderabad, TS",11.95,7,Jul,Hyderabad
+10347,USB-C Charging Cable,1,11.95,2026-09-25 21:40:00,"755 Main St, Bengaluru, KA",11.95,9,Sep,Bengaluru
+10335,Wired Headphones,2,19.99,2026-01-16 21:08:00,"264 Main St, Hyderabad, TS",39.98,1,Jan,Hyderabad
+10286,iPhone 15,1,799.0,2026-01-26 18:52:00,"391 Main St, Delhi, DL",799.0,1,Jan,Delhi
+10972,27in 4K Gaming Monitor,1,389.99,2026-12-01 13:47:00,"802 Main St, Mumbai, MH",389.99,12,Dec,Mumbai
+10098,USB-C Charging Cable,1,11.95,2026-07-16 10:28:00,"363 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10627,iPhone 15,2,799.0,2026-07-26 20:57:00,"734 Main St, Mumbai, MH",1598.0,7,Jul,Mumbai
+11048,Wired Headphones,1,19.99,2026-01-13 12:42:00,"748 Main St, Pune, MH",19.99,1,Jan,Pune
+10934,Wired Headphones,1,19.99,2026-08-08 08:15:00,"947 Main St, Mumbai, MH",19.99,8,Aug,Mumbai
+10711,Lightning Charging Cable,1,14.95,2026-11-03 19:15:00,"792 Main St, Pune, MH",14.95,11,Nov,Pune
+10840,USB-C Charging Cable,2,11.95,2026-09-24 18:06:00,"801 Main St, Chennai, TN",23.9,9,Sep,Chennai
+10629,Lightning Charging Cable,1,14.95,2026-01-15 08:34:00,"110 Main St, Hyderabad, TS",14.95,1,Jan,Hyderabad
+10820,Wired Headphones,1,19.99,2026-06-18 09:34:00,"877 Main St, Chennai, TN",19.99,6,Jun,Chennai
+10775,USB-C Charging Cable,1,11.95,2026-11-28 19:46:00,"703 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10971,Lightning Charging Cable,1,14.95,2026-10-05 14:31:00,"458 Main St, Delhi, DL",14.95,10,Oct,Delhi
+10066,Lightning Charging Cable,1,14.95,2026-08-08 13:54:00,"715 Main St, Patna, BR",14.95,8,Aug,Patna
+11008,Apple AirPods,1,150.0,2026-11-13 19:48:00,"426 Main St, Delhi, DL",150.0,11,Nov,Delhi
+10761,USB-C Charging Cable,2,11.95,2026-03-10 16:40:00,"339 Main St, Delhi, DL",23.9,3,Mar,Delhi
+10583,Mechanical Keyboard,1,89.5,2026-08-08 16:28:00,"649 Main St, Delhi, DL",89.5,8,Aug,Delhi
+11095,MacBook Pro Laptop,1,1700.0,2026-04-17 18:00:00,"131 Main St, Bengaluru, KA",1700.0,4,Apr,Bengaluru
+11110,Wired Headphones,1,19.99,2026-03-08 08:48:00,"331 Main St, Bengaluru, KA",19.99,3,Mar,Bengaluru
+10303,USB-C Charging Cable,2,11.95,2026-08-28 16:46:00,"662 Main St, Bengaluru, KA",23.9,8,Aug,Bengaluru
+10255,Wired Headphones,1,19.99,2026-03-28 10:24:00,"861 Main St, Pune, MH",19.99,3,Mar,Pune
+10981,MacBook Pro Laptop,2,1700.0,2026-06-05 21:03:00,"422 Main St, Chennai, TN",3400.0,6,Jun,Chennai
+10953,27in 4K Gaming Monitor,1,389.99,2026-03-14 18:19:00,"426 Main St, Mumbai, MH",389.99,3,Mar,Mumbai
+10313,27in 4K Gaming Monitor,1,389.99,2026-01-17 15:07:00,"273 Main St, Hyderabad, TS",389.99,1,Jan,Hyderabad
+10543,iPhone 15,1,799.0,2026-04-11 14:34:00,"997 Main St, Mumbai, MH",799.0,4,Apr,Mumbai
+10222,Apple AirPods,1,150.0,2026-08-21 11:56:00,"474 Main St, Mumbai, MH",150.0,8,Aug,Mumbai
+10478,USB-C Charging Cable,1,11.95,2026-08-14 08:29:00,"238 Main St, Kolkata, WB",11.95,8,Aug,Kolkata
+10389,Apple AirPods,1,150.0,2026-10-12 09:04:00,"671 Main St, Mumbai, MH",150.0,10,Oct,Mumbai
+10236,Apple AirPods,1,150.0,2026-10-28 13:23:00,"62 Main St, Bengaluru, KA",150.0,10,Oct,Bengaluru
+10860,Apple AirPods,1,150.0,2026-02-18 12:04:00,"69 Main St, Delhi, DL",150.0,2,Feb,Delhi
+10984,27in 4K Gaming Monitor,1,389.99,2026-02-17 20:25:00,"850 Main St, Kolkata, WB",389.99,2,Feb,Kolkata
+11055,USB-C Charging Cable,1,11.95,2026-12-19 12:39:00,"656 Main St, Chennai, TN",11.95,12,Dec,Chennai
+10306,USB-C Charging Cable,1,11.95,2026-12-24 09:31:00,"312 Main St, Kolkata, WB",11.95,12,Dec,Kolkata
+11122,Wireless Mouse,1,29.99,2026-12-08 13:57:00,"388 Main St, Chennai, TN",29.99,12,Dec,Chennai
+10808,MacBook Pro Laptop,1,1700.0,2026-12-21 12:48:00,"701 Main St, Hyderabad, TS",1700.0,12,Dec,Hyderabad
+10789,Apple AirPods,2,150.0,2026-07-22 12:18:00,"123 Main St, Delhi, DL",300.0,7,Jul,Delhi
+10938,Lightning Charging Cable,1,14.95,2026-12-28 09:09:00,"858 Main St, Delhi, DL",14.95,12,Dec,Delhi
+11150,Apple AirPods,2,150.0,2026-11-09 14:27:00,"212 Main St, Delhi, DL",300.0,11,Nov,Delhi
+10250,USB-C Charging Cable,2,11.95,2026-11-05 12:53:00,"569 Main St, Mumbai, MH",23.9,11,Nov,Mumbai
+11167,USB-C Charging Cable,1,11.95,2026-11-25 09:09:00,"485 Main St, Bengaluru, KA",11.95,11,Nov,Bengaluru
+10610,Apple AirPods,2,150.0,2026-10-07 18:14:00,"40 Main St, Kolkata, WB",300.0,10,Oct,Kolkata
+10072,Apple AirPods,1,150.0,2026-04-08 11:33:00,"766 Main St, Hyderabad, TS",150.0,4,Apr,Hyderabad
+10095,Apple AirPods,1,150.0,2026-11-04 10:04:00,"834 Main St, Kolkata, WB",150.0,11,Nov,Kolkata
+10788,Apple AirPods,1,150.0,2026-06-06 17:48:00,"559 Main St, Hyderabad, TS",150.0,6,Jun,Hyderabad
+10034,USB-C Charging Cable,1,11.95,2026-12-17 21:21:00,"718 Main St, Delhi, DL",11.95,12,Dec,Delhi
+11078,27in 4K Gaming Monitor,1,389.99,2026-10-05 17:15:00,"126 Main St, Bengaluru, KA",389.99,10,Oct,Bengaluru
+10786,USB-C Charging Cable,1,11.95,2026-12-21 14:03:00,"280 Main St, Patna, BR",11.95,12,Dec,Patna
+10594,MacBook Pro Laptop,2,1700.0,2026-06-11 12:18:00,"219 Main St, Pune, MH",3400.0,6,Jun,Pune
+10449,Bose SoundSport Headphones,3,99.99,2026-06-04 20:36:00,"200 Main St, Mumbai, MH",299.96999999999997,6,Jun,Mumbai
+10446,Lightning Charging Cable,1,14.95,2026-12-08 10:56:00,"621 Main St, Mumbai, MH",14.95,12,Dec,Mumbai
+10842,USB-C Charging Cable,1,11.95,2026-10-14 09:55:00,"82 Main St, Pune, MH",11.95,10,Oct,Pune
+11198,USB-C Charging Cable,1,11.95,2026-12-15 13:54:00,"99 Main St, Chennai, TN",11.95,12,Dec,Chennai
+11062,USB-C Charging Cable,2,11.95,2026-12-21 15:51:00,"724 Main St, Bengaluru, KA",23.9,12,Dec,Bengaluru
+10078,Lightning Charging Cable,3,14.95,2026-02-07 21:56:00,"62 Main St, Chennai, TN",44.849999999999994,2,Feb,Chennai
+10085,iPhone 15,1,799.0,2026-05-03 11:31:00,"156 Main St, Mumbai, MH",799.0,5,May,Mumbai
+10553,USB-C Charging Cable,3,11.95,2026-08-21 15:51:00,"393 Main St, Mumbai, MH",35.849999999999994,8,Aug,Mumbai
+10083,Apple AirPods,1,150.0,2026-06-28 14:25:00,"334 Main St, Mumbai, MH",150.0,6,Jun,Mumbai
+10458,Wired Headphones,4,19.99,2026-07-09 16:25:00,"309 Main St, Delhi, DL",79.96,7,Jul,Delhi
+10754,Wired Headphones,1,19.99,2026-06-04 08:22:00,"282 Main St, Bengaluru, KA",19.99,6,Jun,Bengaluru
+10437,27in 4K Gaming Monitor,1,389.99,2026-02-18 08:40:00,"18 Main St, Mumbai, MH",389.99,2,Feb,Mumbai
+11109,Mechanical Keyboard,1,89.5,2026-10-27 08:38:00,"430 Main St, Pune, MH",89.5,10,Oct,Pune
+10911,USB-C Charging Cable,2,11.95,2026-09-02 08:16:00,"394 Main St, Mumbai, MH",23.9,9,Sep,Mumbai
+10405,MacBook Pro Laptop,2,1700.0,2026-05-18 19:45:00,"740 Main St, Pune, MH",3400.0,5,May,Pune
+11056,27in 4K Gaming Monitor,1,389.99,2026-06-24 13:38:00,"781 Main St, Hyderabad, TS",389.99,6,Jun,Hyderabad
+10623,MacBook Pro Laptop,1,1700.0,2026-06-21 13:45:00,"76 Main St, Pune, MH",1700.0,6,Jun,Pune
+11174,USB-C Charging Cable,1,11.95,2026-04-15 11:46:00,"483 Main St, Patna, BR",11.95,4,Apr,Patna
+10105,USB-C Charging Cable,1,11.95,2026-12-02 13:08:00,"563 Main St, Bengaluru, KA",11.95,12,Dec,Bengaluru
+10760,Wireless Mouse,3,29.99,2026-11-16 14:58:00,"717 Main St, Mumbai, MH",89.97,11,Nov,Mumbai
+10621,27in 4K Gaming Monitor,1,389.99,2026-03-22 20:45:00,"558 Main St, Bengaluru, KA",389.99,3,Mar,Bengaluru
+10063,USB-C Charging Cable,1,11.95,2026-11-12 14:07:00,"763 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10282,Apple AirPods,1,150.0,2026-06-21 20:05:00,"549 Main St, Bengaluru, KA",150.0,6,Jun,Bengaluru
+10679,USB-C Charging Cable,2,11.95,2026-12-13 14:37:00,"812 Main St, Kolkata, WB",23.9,12,Dec,Kolkata
+10239,Wireless Mouse,1,29.99,2026-09-03 18:16:00,"724 Main St, Delhi, DL",29.99,9,Sep,Delhi
+10224,Lightning Charging Cable,2,14.95,2026-06-19 18:53:00,"922 Main St, Mumbai, MH",29.9,6,Jun,Mumbai
+10146,27in 4K Gaming Monitor,1,389.99,2026-01-01 10:16:00,"843 Main St, Mumbai, MH",389.99,1,Jan,Mumbai
+11154,Apple AirPods,1,150.0,2026-10-13 16:02:00,"89 Main St, Hyderabad, TS",150.0,10,Oct,Hyderabad
+10374,MacBook Pro Laptop,2,1700.0,2026-10-05 16:46:00,"875 Main St, Kolkata, WB",3400.0,10,Oct,Kolkata
+10119,Wired Headphones,1,19.99,2026-12-13 18:55:00,"518 Main St, Patna, BR",19.99,12,Dec,Patna
+10821,USB-C Charging Cable,2,11.95,2026-11-23 20:18:00,"804 Main St, Bengaluru, KA",23.9,11,Nov,Bengaluru
+10251,Wireless Mouse,1,29.99,2026-05-04 17:51:00,"761 Main St, Mumbai, MH",29.99,5,May,Mumbai
+11168,USB-C Charging Cable,1,11.95,2026-08-22 15:27:00,"958 Main St, Bengaluru, KA",11.95,8,Aug,Bengaluru
+10010,USB-C Charging Cable,1,11.95,2026-10-26 10:02:00,"630 Main St, Mumbai, MH",11.95,10,Oct,Mumbai
+10450,iPhone 15,1,799.0,2026-02-01 16:24:00,"60 Main St, Delhi, DL",799.0,2,Feb,Delhi
+10894,USB-C Charging Cable,4,11.95,2026-06-13 18:13:00,"991 Main St, Kolkata, WB",47.8,6,Jun,Kolkata
+10390,Lightning Charging Cable,1,14.95,2026-11-10 14:19:00,"140 Main St, Patna, BR",14.95,11,Nov,Patna
+11076,Apple AirPods,2,150.0,2026-07-26 13:32:00,"495 Main St, Mumbai, MH",300.0,7,Jul,Mumbai
+10922,27in 4K Gaming Monitor,1,389.99,2026-07-09 21:40:00,"891 Main St, Delhi, DL",389.99,7,Jul,Delhi
+10461,USB-C Charging Cable,1,11.95,2026-02-02 19:43:00,"426 Main St, Bengaluru, KA",11.95,2,Feb,Bengaluru
+11116,Apple AirPods,1,150.0,2026-09-28 12:08:00,"658 Main St, Hyderabad, TS",150.0,9,Sep,Hyderabad
+10145,Wired Headphones,1,19.99,2026-05-28 09:10:00,"738 Main St, Bengaluru, KA",19.99,5,May,Bengaluru
+10502,Lightning Charging Cable,1,14.95,2026-08-15 09:41:00,"849 Main St, Mumbai, MH",14.95,8,Aug,Mumbai
+11119,Mechanical Keyboard,3,89.5,2026-05-10 20:58:00,"198 Main St, Bengaluru, KA",268.5,5,May,Bengaluru
+10540,Lightning Charging Cable,3,14.95,2026-03-12 13:19:00,"736 Main St, Delhi, DL",44.849999999999994,3,Mar,Delhi
+10178,USB-C Charging Cable,1,11.95,2026-06-09 21:17:00,"391 Main St, Hyderabad, TS",11.95,6,Jun,Hyderabad
+11170,Wired Headphones,1,19.99,2026-05-13 16:49:00,"473 Main St, Mumbai, MH",19.99,5,May,Mumbai
+10716,MacBook Pro Laptop,2,1700.0,2026-12-06 20:09:00,"477 Main St, Delhi, DL",3400.0,12,Dec,Delhi
+10599,USB-C Charging Cable,1,11.95,2026-04-13 21:54:00,"591 Main St, Hyderabad, TS",11.95,4,Apr,Hyderabad
+10008,MacBook Pro Laptop,1,1700.0,2026-11-19 11:33:00,"544 Main St, Bengaluru, KA",1700.0,11,Nov,Bengaluru
+10571,Lightning Charging Cable,2,14.95,2026-08-19 10:10:00,"758 Main St, Bengaluru, KA",29.9,8,Aug,Bengaluru
+10862,Apple AirPods,2,150.0,2026-07-25 08:11:00,"908 Main St, Kolkata, WB",300.0,7,Jul,Kolkata
+10358,Apple AirPods,1,150.0,2026-09-17 14:58:00,"744 Main St, Mumbai, MH",150.0,9,Sep,Mumbai
+10330,Lightning Charging Cable,1,14.95,2026-04-11 15:43:00,"807 Main St, Mumbai, MH",14.95,4,Apr,Mumbai
+10722,Mechanical Keyboard,1,89.5,2026-03-28 20:10:00,"646 Main St, Bengaluru, KA",89.5,3,Mar,Bengaluru
+10849,Lightning Charging Cable,1,14.95,2026-08-09 08:50:00,"564 Main St, Mumbai, MH",14.95,8,Aug,Mumbai
+10259,Wired Headphones,2,19.99,2026-09-19 15:25:00,"214 Main St, Kolkata, WB",39.98,9,Sep,Kolkata
+10888,Wired Headphones,4,19.99,2026-04-15 19:12:00,"166 Main St, Delhi, DL",79.96,4,Apr,Delhi
+10912,Lightning Charging Cable,1,14.95,2026-05-11 11:01:00,"639 Main St, Mumbai, MH",14.95,5,May,Mumbai
+10890,27in 4K Gaming Monitor,1,389.99,2026-04-13 14:53:00,"778 Main St, Hyderabad, TS",389.99,4,Apr,Hyderabad
+10616,USB-C Charging Cable,1,11.95,2026-12-10 11:40:00,"505 Main St, Bengaluru, KA",11.95,12,Dec,Bengaluru
+10848,Apple AirPods,4,150.0,2026-12-14 09:18:00,"283 Main St, Bengaluru, KA",600.0,12,Dec,Bengaluru
+10526,Lightning Charging Cable,2,14.95,2026-07-08 21:53:00,"473 Main St, Bengaluru, KA",29.9,7,Jul,Bengaluru
+11178,USB-C Charging Cable,4,11.95,2026-02-15 10:03:00,"850 Main St, Mumbai, MH",47.8,2,Feb,Mumbai
+10736,Wired Headphones,1,19.99,2026-11-26 19:37:00,"308 Main St, Delhi, DL",19.99,11,Nov,Delhi
+10769,Lightning Charging Cable,1,14.95,2026-06-08 21:52:00,"803 Main St, Delhi, DL",14.95,6,Jun,Delhi
+11152,27in 4K Gaming Monitor,1,389.99,2026-11-18 08:00:00,"810 Main St, Delhi, DL",389.99,11,Nov,Delhi
+10441,Lightning Charging Cable,1,14.95,2026-02-15 09:59:00,"828 Main St, Bengaluru, KA",14.95,2,Feb,Bengaluru
+10532,Lightning Charging Cable,1,14.95,2026-12-26 14:00:00,"408 Main St, Pune, MH",14.95,12,Dec,Pune
+11044,USB-C Charging Cable,1,11.95,2026-09-01 11:18:00,"424 Main St, Kolkata, WB",11.95,9,Sep,Kolkata
+10229,27in 4K Gaming Monitor,2,389.99,2026-12-19 16:46:00,"871 Main St, Delhi, DL",779.98,12,Dec,Delhi
+11075,USB-C Charging Cable,2,11.95,2026-12-11 11:57:00,"882 Main St, Pune, MH",23.9,12,Dec,Pune
+10213,Apple AirPods,2,150.0,2026-10-19 17:53:00,"28 Main St, Mumbai, MH",300.0,10,Oct,Mumbai
+10080,Wired Headphones,1,19.99,2026-02-12 15:48:00,"529 Main St, Hyderabad, TS",19.99,2,Feb,Hyderabad
+10149,MacBook Pro Laptop,1,1700.0,2026-01-01 08:24:00,"594 Main St, Delhi, DL",1700.0,1,Jan,Delhi
+10721,Wireless Mouse,2,29.99,2026-12-17 10:16:00,"613 Main St, Bengaluru, KA",59.98,12,Dec,Bengaluru
+10725,Lightning Charging Cable,1,14.95,2026-09-05 08:21:00,"644 Main St, Delhi, DL",14.95,9,Sep,Delhi
+10715,Lightning Charging Cable,1,14.95,2026-06-27 20:41:00,"878 Main St, Bengaluru, KA",14.95,6,Jun,Bengaluru
+10134,Apple AirPods,2,150.0,2026-06-14 21:09:00,"577 Main St, Mumbai, MH",300.0,6,Jun,Mumbai
+10844,Wireless Mouse,1,29.99,2026-12-03 13:02:00,"781 Main St, Delhi, DL",29.99,12,Dec,Delhi
+10409,MacBook Pro Laptop,1,1700.0,2026-12-20 21:21:00,"634 Main St, Mumbai, MH",1700.0,12,Dec,Mumbai
+10773,Apple AirPods,4,150.0,2026-03-13 19:11:00,"610 Main St, Delhi, DL",600.0,3,Mar,Delhi
+10508,27in 4K Gaming Monitor,1,389.99,2026-11-17 13:39:00,"288 Main St, Bengaluru, KA",389.99,11,Nov,Bengaluru
+11011,Mechanical Keyboard,1,89.5,2026-04-17 18:18:00,"256 Main St, Pune, MH",89.5,4,Apr,Pune
+10505,Wired Headphones,1,19.99,2026-10-28 15:23:00,"626 Main St, Chennai, TN",19.99,10,Oct,Chennai
+10733,USB-C Charging Cable,1,11.95,2026-10-03 15:58:00,"865 Main St, Mumbai, MH",11.95,10,Oct,Mumbai
+10348,USB-C Charging Cable,2,11.95,2026-01-22 10:16:00,"567 Main St, Bengaluru, KA",23.9,1,Jan,Bengaluru
+10387,iPhone 15,1,799.0,2026-05-19 13:48:00,"792 Main St, Delhi, DL",799.0,5,May,Delhi
+10001,Lightning Charging Cable,1,14.95,2026-06-12 17:01:00,"522 Main St, Patna, BR",14.95,6,Jun,Patna
+10361,iPhone 15,1,799.0,2026-06-12 09:10:00,"573 Main St, Hyderabad, TS",799.0,6,Jun,Hyderabad
+11145,Bose SoundSport Headphones,2,99.99,2026-05-26 17:06:00,"582 Main St, Mumbai, MH",199.98,5,May,Mumbai
+10476,USB-C Charging Cable,1,11.95,2026-12-02 17:41:00,"615 Main St, Mumbai, MH",11.95,12,Dec,Mumbai
+11097,Apple AirPods,3,150.0,2026-04-04 19:55:00,"694 Main St, Mumbai, MH",450.0,4,Apr,Mumbai
+10771,27in 4K Gaming Monitor,1,389.99,2026-02-03 08:16:00,"108 Main St, Delhi, DL",389.99,2,Feb,Delhi
+10173,27in 4K Gaming Monitor,2,389.99,2026-08-03 12:40:00,"714 Main St, Pune, MH",779.98,8,Aug,Pune
+10451,iPhone 15,1,799.0,2026-11-01 11:17:00,"402 Main St, Mumbai, MH",799.0,11,Nov,Mumbai
+10126,Apple AirPods,1,150.0,2026-07-11 20:25:00,"985 Main St, Mumbai, MH",150.0,7,Jul,Mumbai
+10853,Lightning Charging Cable,1,14.95,2026-04-02 10:07:00,"624 Main St, Delhi, DL",14.95,4,Apr,Delhi
+10531,USB-C Charging Cable,2,11.95,2026-11-21 08:50:00,"192 Main St, Patna, BR",23.9,11,Nov,Patna
+10091,Bose SoundSport Headphones,1,99.99,2026-02-07 09:49:00,"285 Main St, Mumbai, MH",99.99,2,Feb,Mumbai
+11173,Wired Headphones,1,19.99,2026-09-21 21:44:00,"132 Main St, Kolkata, WB",19.99,9,Sep,Kolkata
+10182,Apple AirPods,2,150.0,2026-02-12 10:30:00,"279 Main St, Mumbai, MH",300.0,2,Feb,Mumbai
+10701,Lightning Charging Cable,1,14.95,2026-08-06 16:35:00,"744 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+11024,USB-C Charging Cable,1,11.95,2026-12-08 10:16:00,"722 Main St, Mumbai, MH",11.95,12,Dec,Mumbai
+10252,Wireless Mouse,2,29.99,2026-06-28 12:23:00,"868 Main St, Chennai, TN",59.98,6,Jun,Chennai
+10070,Lightning Charging Cable,4,14.95,2026-12-17 16:17:00,"725 Main St, Pune, MH",59.8,12,Dec,Pune
+10132,Apple AirPods,2,150.0,2026-04-12 18:55:00,"720 Main St, Mumbai, MH",300.0,4,Apr,Mumbai
+10301,Bose SoundSport Headphones,1,99.99,2026-01-09 09:06:00,"167 Main St, Mumbai, MH",99.99,1,Jan,Mumbai
+11046,Wired Headphones,1,19.99,2026-09-05 10:27:00,"169 Main St, Mumbai, MH",19.99,9,Sep,Mumbai
+10327,USB-C Charging Cable,3,11.95,2026-08-13 11:14:00,"316 Main St, Delhi, DL",35.849999999999994,8,Aug,Delhi
+11186,USB-C Charging Cable,3,11.95,2026-12-05 20:41:00,"775 Main St, Patna, BR",35.849999999999994,12,Dec,Patna
+10500,Apple AirPods,1,150.0,2026-12-26 20:27:00,"290 Main St, Bengaluru, KA",150.0,12,Dec,Bengaluru
+10830,Wired Headphones,1,19.99,2026-07-20 09:03:00,"770 Main St, Mumbai, MH",19.99,7,Jul,Mumbai
+10940,Wired Headphones,1,19.99,2026-09-20 21:21:00,"926 Main St, Kolkata, WB",19.99,9,Sep,Kolkata
+10496,USB-C Charging Cable,1,11.95,2026-06-21 18:36:00,"698 Main St, Hyderabad, TS",11.95,6,Jun,Hyderabad
+10339,Apple AirPods,1,150.0,2026-07-09 15:31:00,"727 Main St, Bengaluru, KA",150.0,7,Jul,Bengaluru
+10986,Lightning Charging Cable,2,14.95,2026-08-17 11:09:00,"154 Main St, Bengaluru, KA",29.9,8,Aug,Bengaluru
+10165,Lightning Charging Cable,1,14.95,2026-02-15 10:40:00,"239 Main St, Delhi, DL",14.95,2,Feb,Delhi
+10029,USB-C Charging Cable,3,11.95,2026-09-20 17:18:00,"529 Main St, Kolkata, WB",35.849999999999994,9,Sep,Kolkata
+10517,Mechanical Keyboard,1,89.5,2026-06-14 11:56:00,"266 Main St, Kolkata, WB",89.5,6,Jun,Kolkata
+10194,USB-C Charging Cable,1,11.95,2026-09-04 16:44:00,"294 Main St, Bengaluru, KA",11.95,9,Sep,Bengaluru
+10650,iPhone 15,1,799.0,2026-08-25 10:55:00,"231 Main St, Delhi, DL",799.0,8,Aug,Delhi
+10797,Bose SoundSport Headphones,1,99.99,2026-12-06 14:13:00,"343 Main St, Delhi, DL",99.99,12,Dec,Delhi
+10170,Wired Headphones,2,19.99,2026-09-17 08:13:00,"165 Main St, Kolkata, WB",39.98,9,Sep,Kolkata
+10843,Wireless Mouse,1,29.99,2026-03-06 20:54:00,"755 Main St, Delhi, DL",29.99,3,Mar,Delhi
+10519,Wired Headphones,1,19.99,2026-12-10 16:02:00,"707 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10941,27in 4K Gaming Monitor,1,389.99,2026-05-04 15:25:00,"69 Main St, Mumbai, MH",389.99,5,May,Mumbai
+10719,Lightning Charging Cable,2,14.95,2026-03-04 15:33:00,"547 Main St, Delhi, DL",29.9,3,Mar,Delhi
+10492,Wired Headphones,1,19.99,2026-09-24 12:28:00,"98 Main St, Bengaluru, KA",19.99,9,Sep,Bengaluru
+10074,iPhone 15,1,799.0,2026-11-27 14:40:00,"441 Main St, Hyderabad, TS",799.0,11,Nov,Hyderabad
+11004,USB-C Charging Cable,1,11.95,2026-10-06 17:48:00,"302 Main St, Mumbai, MH",11.95,10,Oct,Mumbai
+10588,Lightning Charging Cable,4,14.95,2026-03-02 19:50:00,"437 Main St, Delhi, DL",59.8,3,Mar,Delhi
+10235,27in 4K Gaming Monitor,1,389.99,2026-04-03 14:37:00,"300 Main St, Mumbai, MH",389.99,4,Apr,Mumbai
+10215,Wireless Mouse,1,29.99,2026-10-19 17:00:00,"741 Main St, Patna, BR",29.99,10,Oct,Patna
+10969,USB-C Charging Cable,1,11.95,2026-08-24 12:08:00,"911 Main St, Bengaluru, KA",11.95,8,Aug,Bengaluru
+10133,Wired Headphones,1,19.99,2026-02-25 13:54:00,"675 Main St, Hyderabad, TS",19.99,2,Feb,Hyderabad
+10794,USB-C Charging Cable,1,11.95,2026-09-21 14:13:00,"368 Main St, Delhi, DL",11.95,9,Sep,Delhi
+11049,Lightning Charging Cable,1,14.95,2026-11-08 09:56:00,"190 Main St, Pune, MH",14.95,11,Nov,Pune
+10962,Lightning Charging Cable,1,14.95,2026-09-22 17:33:00,"442 Main St, Pune, MH",14.95,9,Sep,Pune
+10186,USB-C Charging Cable,4,11.95,2026-10-28 11:08:00,"922 Main St, Chennai, TN",47.8,10,Oct,Chennai
+10042,Lightning Charging Cable,1,14.95,2026-08-27 10:35:00,"978 Main St, Mumbai, MH",14.95,8,Aug,Mumbai
+10109,Wireless Mouse,1,29.99,2026-04-13 20:03:00,"454 Main St, Bengaluru, KA",29.99,4,Apr,Bengaluru
+10868,Lightning Charging Cable,1,14.95,2026-03-14 19:27:00,"920 Main St, Bengaluru, KA",14.95,3,Mar,Bengaluru
+10569,Wired Headphones,1,19.99,2026-12-13 13:09:00,"412 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10667,Apple AirPods,1,150.0,2026-04-17 20:06:00,"95 Main St, Mumbai, MH",150.0,4,Apr,Mumbai
+11025,iPhone 15,1,799.0,2026-12-21 20:09:00,"735 Main St, Bengaluru, KA",799.0,12,Dec,Bengaluru
+11166,MacBook Pro Laptop,1,1700.0,2026-11-11 10:48:00,"727 Main St, Patna, BR",1700.0,11,Nov,Patna
+10484,USB-C Charging Cable,1,11.95,2026-09-18 10:42:00,"802 Main St, Bengaluru, KA",11.95,9,Sep,Bengaluru
+10469,iPhone 15,2,799.0,2026-04-13 19:52:00,"157 Main St, Bengaluru, KA",1598.0,4,Apr,Bengaluru
+10025,USB-C Charging Cable,1,11.95,2026-07-20 11:29:00,"602 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10677,USB-C Charging Cable,1,11.95,2026-02-09 11:27:00,"707 Main St, Hyderabad, TS",11.95,2,Feb,Hyderabad
+10696,27in 4K Gaming Monitor,1,389.99,2026-09-28 15:56:00,"809 Main St, Patna, BR",389.99,9,Sep,Patna
+11200,27in 4K Gaming Monitor,1,389.99,2026-03-10 09:04:00,"320 Main St, Bengaluru, KA",389.99,3,Mar,Bengaluru
+10367,iPhone 15,4,799.0,2026-12-12 15:46:00,"671 Main St, Pune, MH",3196.0,12,Dec,Pune
+10859,Wired Headphones,3,19.99,2026-08-20 12:10:00,"677 Main St, Patna, BR",59.97,8,Aug,Patna
+11064,Wireless Mouse,1,29.99,2026-07-26 16:32:00,"989 Main St, Bengaluru, KA",29.99,7,Jul,Bengaluru
+10384,USB-C Charging Cable,1,11.95,2026-11-05 17:45:00,"185 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10455,Lightning Charging Cable,1,14.95,2026-02-21 10:37:00,"630 Main St, Delhi, DL",14.95,2,Feb,Delhi
+10265,Wired Headphones,1,19.99,2026-11-04 19:15:00,"86 Main St, Mumbai, MH",19.99,11,Nov,Mumbai
+10778,Wireless Mouse,1,29.99,2026-10-22 20:00:00,"249 Main St, Hyderabad, TS",29.99,10,Oct,Hyderabad
+11003,USB-C Charging Cable,1,11.95,2026-11-20 10:00:00,"187 Main St, Bengaluru, KA",11.95,11,Nov,Bengaluru
+10445,USB-C Charging Cable,1,11.95,2026-11-27 12:25:00,"559 Main St, Chennai, TN",11.95,11,Nov,Chennai
+10396,USB-C Charging Cable,1,11.95,2026-12-11 18:32:00,"504 Main St, Hyderabad, TS",11.95,12,Dec,Hyderabad
+10865,USB-C Charging Cable,1,11.95,2026-06-22 15:32:00,"791 Main St, Bengaluru, KA",11.95,6,Jun,Bengaluru
+10177,Wired Headphones,2,19.99,2026-10-06 11:12:00,"876 Main St, Kolkata, WB",39.98,10,Oct,Kolkata
+10019,Wired Headphones,1,19.99,2026-07-13 18:38:00,"819 Main St, Hyderabad, TS",19.99,7,Jul,Hyderabad
+10723,Lightning Charging Cable,1,14.95,2026-02-02 11:31:00,"956 Main St, Kolkata, WB",14.95,2,Feb,Kolkata
+10833,Apple AirPods,1,150.0,2026-03-15 16:01:00,"22 Main St, Mumbai, MH",150.0,3,Mar,Mumbai
+10596,USB-C Charging Cable,2,11.95,2026-07-12 11:59:00,"303 Main St, Mumbai, MH",23.9,7,Jul,Mumbai
+10062,Lightning Charging Cable,2,14.95,2026-05-15 15:22:00,"847 Main St, Mumbai, MH",29.9,5,May,Mumbai
+10273,Wired Headphones,2,19.99,2026-11-19 17:53:00,"485 Main St, Delhi, DL",39.98,11,Nov,Delhi
+11137,Apple AirPods,1,150.0,2026-11-21 15:33:00,"284 Main St, Pune, MH",150.0,11,Nov,Pune
+10279,Apple AirPods,2,150.0,2026-10-13 08:40:00,"86 Main St, Bengaluru, KA",300.0,10,Oct,Bengaluru
+11184,Lightning Charging Cable,1,14.95,2026-12-22 20:26:00,"575 Main St, Pune, MH",14.95,12,Dec,Pune
+10369,Apple AirPods,4,150.0,2026-04-20 17:27:00,"42 Main St, Kolkata, WB",600.0,4,Apr,Kolkata
+10907,USB-C Charging Cable,1,11.95,2026-11-19 11:07:00,"274 Main St, Pune, MH",11.95,11,Nov,Pune
+10838,Wired Headphones,1,19.99,2026-06-13 11:36:00,"351 Main St, Pune, MH",19.99,6,Jun,Pune
+11031,Apple AirPods,1,150.0,2026-01-27 13:51:00,"582 Main St, Delhi, DL",150.0,1,Jan,Delhi
+10738,Mechanical Keyboard,1,89.5,2026-11-22 17:00:00,"60 Main St, Mumbai, MH",89.5,11,Nov,Mumbai
+10799,USB-C Charging Cable,2,11.95,2026-10-02 11:54:00,"178 Main St, Bengaluru, KA",23.9,10,Oct,Bengaluru
+10548,Bose SoundSport Headphones,1,99.99,2026-10-18 21:25:00,"382 Main St, Delhi, DL",99.99,10,Oct,Delhi
+10900,iPhone 15,1,799.0,2026-02-11 15:19:00,"685 Main St, Bengaluru, KA",799.0,2,Feb,Bengaluru
+10689,Wired Headphones,1,19.99,2026-11-22 09:29:00,"897 Main St, Delhi, DL",19.99,11,Nov,Delhi
+10921,USB-C Charging Cable,3,11.95,2026-11-21 18:19:00,"868 Main St, Pune, MH",35.849999999999994,11,Nov,Pune
+10457,Wireless Mouse,1,29.99,2026-01-05 19:17:00,"948 Main St, Kolkata, WB",29.99,1,Jan,Kolkata
+10394,iPhone 15,2,799.0,2026-11-24 18:55:00,"301 Main St, Delhi, DL",1598.0,11,Nov,Delhi
+10676,Wired Headphones,3,19.99,2026-12-10 10:03:00,"278 Main St, Bengaluru, KA",59.97,12,Dec,Bengaluru
+10933,Wired Headphones,1,19.99,2026-12-07 13:34:00,"976 Main St, Patna, BR",19.99,12,Dec,Patna
+10987,Lightning Charging Cable,1,14.95,2026-10-28 12:52:00,"965 Main St, Delhi, DL",14.95,10,Oct,Delhi
+10376,Apple AirPods,2,150.0,2026-05-26 12:37:00,"352 Main St, Kolkata, WB",300.0,5,May,Kolkata
+10413,USB-C Charging Cable,1,11.95,2026-12-16 10:45:00,"66 Main St, Patna, BR",11.95,12,Dec,Patna
+10075,MacBook Pro Laptop,1,1700.0,2026-10-14 14:11:00,"315 Main St, Chennai, TN",1700.0,10,Oct,Chennai
+11133,Mechanical Keyboard,1,89.5,2026-02-18 09:36:00,"481 Main St, Mumbai, MH",89.5,2,Feb,Mumbai
+10882,Wired Headphones,1,19.99,2026-10-02 19:01:00,"968 Main St, Hyderabad, TS",19.99,10,Oct,Hyderabad
+10501,USB-C Charging Cable,1,11.95,2026-10-07 09:27:00,"452 Main St, Delhi, DL",11.95,10,Oct,Delhi
+10819,Lightning Charging Cable,1,14.95,2026-01-04 14:47:00,"690 Main St, Bengaluru, KA",14.95,1,Jan,Bengaluru
+10617,USB-C Charging Cable,1,11.95,2026-02-15 19:47:00,"262 Main St, Mumbai, MH",11.95,2,Feb,Mumbai
+10115,USB-C Charging Cable,1,11.95,2026-09-14 08:18:00,"889 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10418,MacBook Pro Laptop,1,1700.0,2026-05-08 14:29:00,"120 Main St, Pune, MH",1700.0,5,May,Pune
+10602,USB-C Charging Cable,1,11.95,2026-05-17 15:39:00,"62 Main St, Hyderabad, TS",11.95,5,May,Hyderabad
+10605,USB-C Charging Cable,1,11.95,2026-03-24 21:13:00,"384 Main St, Chennai, TN",11.95,3,Mar,Chennai
+10090,Apple AirPods,1,150.0,2026-07-14 21:23:00,"308 Main St, Kolkata, WB",150.0,7,Jul,Kolkata
+11160,Lightning Charging Cable,3,14.95,2026-01-07 15:37:00,"905 Main St, Bengaluru, KA",44.849999999999994,1,Jan,Bengaluru
+10499,iPhone 15,1,799.0,2026-12-12 11:36:00,"218 Main St, Pune, MH",799.0,12,Dec,Pune
+10967,MacBook Pro Laptop,1,1700.0,2026-10-23 17:26:00,"78 Main St, Kolkata, WB",1700.0,10,Oct,Kolkata
+10903,iPhone 15,1,799.0,2026-03-23 15:17:00,"739 Main St, Mumbai, MH",799.0,3,Mar,Mumbai
+10901,Bose SoundSport Headphones,1,99.99,2026-04-02 14:28:00,"577 Main St, Mumbai, MH",99.99,4,Apr,Mumbai
+10012,Wired Headphones,4,19.99,2026-12-26 09:22:00,"666 Main St, Mumbai, MH",79.96,12,Dec,Mumbai
+10397,USB-C Charging Cable,1,11.95,2026-11-02 15:49:00,"370 Main St, Chennai, TN",11.95,11,Nov,Chennai
+10772,USB-C Charging Cable,1,11.95,2026-11-16 15:48:00,"548 Main St, Delhi, DL",11.95,11,Nov,Delhi
+10556,Lightning Charging Cable,2,14.95,2026-06-23 10:52:00,"746 Main St, Hyderabad, TS",29.9,6,Jun,Hyderabad
+10043,USB-C Charging Cable,1,11.95,2026-01-20 14:07:00,"139 Main St, Mumbai, MH",11.95,1,Jan,Mumbai
+10168,Apple AirPods,2,150.0,2026-03-23 12:47:00,"689 Main St, Pune, MH",300.0,3,Mar,Pune
+10417,Mechanical Keyboard,2,89.5,2026-05-23 21:02:00,"492 Main St, Bengaluru, KA",179.0,5,May,Bengaluru
+10577,USB-C Charging Cable,1,11.95,2026-03-20 16:16:00,"787 Main St, Mumbai, MH",11.95,3,Mar,Mumbai
+10268,Lightning Charging Cable,1,14.95,2026-10-02 16:39:00,"419 Main St, Delhi, DL",14.95,10,Oct,Delhi
+10826,Lightning Charging Cable,1,14.95,2026-12-15 18:09:00,"253 Main St, Pune, MH",14.95,12,Dec,Pune
+10427,USB-C Charging Cable,1,11.95,2026-07-22 11:16:00,"131 Main St, Mumbai, MH",11.95,7,Jul,Mumbai
+10691,USB-C Charging Cable,1,11.95,2026-05-09 09:24:00,"783 Main St, Hyderabad, TS",11.95,5,May,Hyderabad
+10545,Wired Headphones,1,19.99,2026-09-23 18:48:00,"589 Main St, Kolkata, WB",19.99,9,Sep,Kolkata
+11134,USB-C Charging Cable,1,11.95,2026-04-22 16:14:00,"204 Main St, Bengaluru, KA",11.95,4,Apr,Bengaluru
+10675,Wired Headphones,1,19.99,2026-07-11 20:46:00,"914 Main St, Mumbai, MH",19.99,7,Jul,Mumbai
+10690,Mechanical Keyboard,2,89.5,2026-03-07 15:36:00,"105 Main St, Pune, MH",179.0,3,Mar,Pune
+11066,Lightning Charging Cable,4,14.95,2026-10-04 17:45:00,"959 Main St, Mumbai, MH",59.8,10,Oct,Mumbai
+11188,USB-C Charging Cable,1,11.95,2026-02-24 10:24:00,"244 Main St, Bengaluru, KA",11.95,2,Feb,Bengaluru
+11005,Lightning Charging Cable,1,14.95,2026-11-10 08:44:00,"55 Main St, Bengaluru, KA",14.95,11,Nov,Bengaluru
+10904,USB-C Charging Cable,1,11.95,2026-09-19 19:09:00,"249 Main St, Bengaluru, KA",11.95,9,Sep,Bengaluru
+10258,iPhone 15,1,799.0,2026-10-17 12:59:00,"660 Main St, Mumbai, MH",799.0,10,Oct,Mumbai
+10336,Mechanical Keyboard,2,89.5,2026-01-10 18:54:00,"613 Main St, Hyderabad, TS",179.0,1,Jan,Hyderabad
+10016,Lightning Charging Cable,1,14.95,2026-03-04 12:26:00,"919 Main St, Delhi, DL",14.95,3,Mar,Delhi
+10923,Lightning Charging Cable,1,14.95,2026-12-28 18:48:00,"983 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10325,Lightning Charging Cable,4,14.95,2026-12-24 11:27:00,"967 Main St, Hyderabad, TS",59.8,12,Dec,Hyderabad
+10608,Lightning Charging Cable,1,14.95,2026-06-04 10:41:00,"285 Main St, Hyderabad, TS",14.95,6,Jun,Hyderabad
+11132,Apple AirPods,1,150.0,2026-08-25 19:42:00,"346 Main St, Delhi, DL",150.0,8,Aug,Delhi
+10809,Apple AirPods,4,150.0,2026-07-02 10:39:00,"771 Main St, Chennai, TN",600.0,7,Jul,Chennai
+10223,MacBook Pro Laptop,1,1700.0,2026-02-23 15:48:00,"237 Main St, Mumbai, MH",1700.0,2,Feb,Mumbai
+10180,Lightning Charging Cable,1,14.95,2026-03-09 14:12:00,"952 Main St, Bengaluru, KA",14.95,3,Mar,Bengaluru
+10100,Lightning Charging Cable,1,14.95,2026-02-28 15:10:00,"935 Main St, Hyderabad, TS",14.95,2,Feb,Hyderabad
+10522,Wireless Mouse,1,29.99,2026-06-09 10:44:00,"216 Main St, Bengaluru, KA",29.99,6,Jun,Bengaluru
+10023,USB-C Charging Cable,1,11.95,2026-05-23 20:16:00,"329 Main St, Chennai, TN",11.95,5,May,Chennai
+10357,MacBook Pro Laptop,2,1700.0,2026-01-05 11:09:00,"166 Main St, Chennai, TN",3400.0,1,Jan,Chennai
+10734,27in 4K Gaming Monitor,1,389.99,2026-08-22 18:20:00,"262 Main St, Kolkata, WB",389.99,8,Aug,Kolkata
+10983,Wireless Mouse,2,29.99,2026-02-04 08:18:00,"11 Main St, Hyderabad, TS",59.98,2,Feb,Hyderabad
+11123,USB-C Charging Cable,2,11.95,2026-11-18 20:42:00,"11 Main St, Bengaluru, KA",23.9,11,Nov,Bengaluru
+10612,Lightning Charging Cable,2,14.95,2026-11-01 21:51:00,"67 Main St, Mumbai, MH",29.9,11,Nov,Mumbai
+11030,Bose SoundSport Headphones,4,99.99,2026-11-08 15:34:00,"485 Main St, Delhi, DL",399.96,11,Nov,Delhi
+10341,Lightning Charging Cable,3,14.95,2026-08-05 19:49:00,"746 Main St, Patna, BR",44.849999999999994,8,Aug,Patna
+10432,USB-C Charging Cable,1,11.95,2026-11-23 14:10:00,"32 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10963,USB-C Charging Cable,1,11.95,2026-04-06 12:21:00,"440 Main St, Hyderabad, TS",11.95,4,Apr,Hyderabad
+10218,Lightning Charging Cable,1,14.95,2026-10-04 13:59:00,"12 Main St, Mumbai, MH",14.95,10,Oct,Mumbai
+10204,Apple AirPods,2,150.0,2026-12-11 21:17:00,"113 Main St, Mumbai, MH",300.0,12,Dec,Mumbai
+10927,Wired Headphones,1,19.99,2026-05-16 12:06:00,"334 Main St, Mumbai, MH",19.99,5,May,Mumbai
+10944,Wired Headphones,1,19.99,2026-11-07 10:38:00,"586 Main St, Hyderabad, TS",19.99,11,Nov,Hyderabad
+10094,Lightning Charging Cable,1,14.95,2026-08-20 19:05:00,"859 Main St, Delhi, DL",14.95,8,Aug,Delhi
+10925,Lightning Charging Cable,3,14.95,2026-07-19 08:48:00,"440 Main St, Pune, MH",44.849999999999994,7,Jul,Pune
+10069,iPhone 15,1,799.0,2026-02-25 19:33:00,"921 Main St, Mumbai, MH",799.0,2,Feb,Mumbai
+10959,USB-C Charging Cable,4,11.95,2026-03-02 20:01:00,"442 Main St, Delhi, DL",47.8,3,Mar,Delhi
+10285,MacBook Pro Laptop,3,1700.0,2026-09-03 17:31:00,"787 Main St, Hyderabad, TS",5100.0,9,Sep,Hyderabad
+10697,Lightning Charging Cable,1,14.95,2026-05-14 14:47:00,"445 Main St, Delhi, DL",14.95,5,May,Delhi
+10086,Lightning Charging Cable,1,14.95,2026-05-20 15:21:00,"175 Main St, Hyderabad, TS",14.95,5,May,Hyderabad
+10435,Bose SoundSport Headphones,1,99.99,2026-02-10 16:43:00,"478 Main St, Mumbai, MH",99.99,2,Feb,Mumbai
+10815,Lightning Charging Cable,1,14.95,2026-11-03 19:15:00,"118 Main St, Bengaluru, KA",14.95,11,Nov,Bengaluru
+10154,Lightning Charging Cable,1,14.95,2026-07-20 13:18:00,"982 Main St, Hyderabad, TS",14.95,7,Jul,Hyderabad
+10076,27in 4K Gaming Monitor,3,389.99,2026-10-18 11:48:00,"918 Main St, Mumbai, MH",1169.97,10,Oct,Mumbai
+11054,Lightning Charging Cable,1,14.95,2026-11-13 13:44:00,"89 Main St, Chennai, TN",14.95,11,Nov,Chennai
+10581,Wired Headphones,2,19.99,2026-07-28 14:44:00,"594 Main St, Chennai, TN",39.98,7,Jul,Chennai
+10447,USB-C Charging Cable,1,11.95,2026-12-25 20:11:00,"714 Main St, Chennai, TN",11.95,12,Dec,Chennai
+10704,USB-C Charging Cable,2,11.95,2026-03-13 20:55:00,"491 Main St, Bengaluru, KA",23.9,3,Mar,Bengaluru
+10189,Lightning Charging Cable,1,14.95,2026-08-27 13:53:00,"459 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+10272,USB-C Charging Cable,2,11.95,2026-11-10 11:26:00,"560 Main St, Hyderabad, TS",23.9,11,Nov,Hyderabad
+10237,27in 4K Gaming Monitor,1,389.99,2026-05-10 09:01:00,"696 Main St, Delhi, DL",389.99,5,May,Delhi
+10488,Wired Headphones,1,19.99,2026-05-19 16:19:00,"135 Main St, Delhi, DL",19.99,5,May,Delhi
+11171,iPhone 15,1,799.0,2026-09-18 09:06:00,"796 Main St, Bengaluru, KA",799.0,9,Sep,Bengaluru
+10560,Lightning Charging Cable,1,14.95,2026-09-28 11:00:00,"112 Main St, Mumbai, MH",14.95,9,Sep,Mumbai
+10118,Wired Headphones,1,19.99,2026-03-11 08:47:00,"284 Main St, Mumbai, MH",19.99,3,Mar,Mumbai
+10638,Lightning Charging Cable,1,14.95,2026-04-17 12:33:00,"101 Main St, Delhi, DL",14.95,4,Apr,Delhi
+11088,USB-C Charging Cable,2,11.95,2026-03-08 16:58:00,"345 Main St, Hyderabad, TS",23.9,3,Mar,Hyderabad
+10751,Lightning Charging Cable,2,14.95,2026-02-22 12:05:00,"501 Main St, Chennai, TN",29.9,2,Feb,Chennai
+10513,Bose SoundSport Headphones,1,99.99,2026-12-26 15:26:00,"153 Main St, Mumbai, MH",99.99,12,Dec,Mumbai
+10634,iPhone 15,1,799.0,2026-08-10 21:23:00,"402 Main St, Mumbai, MH",799.0,8,Aug,Mumbai
+10804,Lightning Charging Cable,2,14.95,2026-09-18 21:18:00,"744 Main St, Delhi, DL",29.9,9,Sep,Delhi
+11027,Lightning Charging Cable,1,14.95,2026-11-11 10:26:00,"922 Main St, Pune, MH",14.95,11,Nov,Pune
+10885,Lightning Charging Cable,1,14.95,2026-11-02 10:38:00,"74 Main St, Mumbai, MH",14.95,11,Nov,Mumbai
+10127,Apple AirPods,1,150.0,2026-11-22 08:28:00,"423 Main St, Mumbai, MH",150.0,11,Nov,Mumbai
+10791,USB-C Charging Cable,3,11.95,2026-03-08 16:51:00,"577 Main St, Bengaluru, KA",35.849999999999994,3,Mar,Bengaluru
+10117,iPhone 15,3,799.0,2026-11-06 11:05:00,"154 Main St, Kolkata, WB",2397.0,11,Nov,Kolkata
+10474,Apple AirPods,1,150.0,2026-12-11 19:07:00,"711 Main St, Delhi, DL",150.0,12,Dec,Delhi
+10741,USB-C Charging Cable,1,11.95,2026-07-23 12:35:00,"740 Main St, Delhi, DL",11.95,7,Jul,Delhi
+11144,27in 4K Gaming Monitor,1,389.99,2026-08-03 15:21:00,"859 Main St, Kolkata, WB",389.99,8,Aug,Kolkata
+10058,MacBook Pro Laptop,1,1700.0,2026-04-25 12:29:00,"52 Main St, Pune, MH",1700.0,4,Apr,Pune
+10604,MacBook Pro Laptop,1,1700.0,2026-02-10 16:20:00,"949 Main St, Bengaluru, KA",1700.0,2,Feb,Bengaluru
+10787,Lightning Charging Cable,3,14.95,2026-09-20 19:17:00,"529 Main St, Chennai, TN",44.849999999999994,9,Sep,Chennai
+10994,USB-C Charging Cable,1,11.95,2026-09-04 13:58:00,"453 Main St, Delhi, DL",11.95,9,Sep,Delhi
+10657,USB-C Charging Cable,1,11.95,2026-05-18 14:40:00,"475 Main St, Mumbai, MH",11.95,5,May,Mumbai
+10924,Bose SoundSport Headphones,1,99.99,2026-11-14 08:26:00,"649 Main St, Chennai, TN",99.99,11,Nov,Chennai
+10943,USB-C Charging Cable,3,11.95,2026-10-06 18:54:00,"266 Main St, Bengaluru, KA",35.849999999999994,10,Oct,Bengaluru
+10106,Lightning Charging Cable,1,14.95,2026-04-24 12:26:00,"768 Main St, Patna, BR",14.95,4,Apr,Patna
+10636,Apple AirPods,2,150.0,2026-07-24 12:39:00,"883 Main St, Pune, MH",300.0,7,Jul,Pune
+10370,USB-C Charging Cable,2,11.95,2026-02-18 15:10:00,"849 Main St, Bengaluru, KA",23.9,2,Feb,Bengaluru
+10269,USB-C Charging Cable,1,11.95,2026-06-04 08:27:00,"623 Main St, Delhi, DL",11.95,6,Jun,Delhi
+10656,Wired Headphones,1,19.99,2026-03-23 20:52:00,"884 Main St, Pune, MH",19.99,3,Mar,Pune
+10350,USB-C Charging Cable,1,11.95,2026-09-28 19:25:00,"239 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10774,Lightning Charging Cable,1,14.95,2026-06-23 10:47:00,"155 Main St, Bengaluru, KA",14.95,6,Jun,Bengaluru
+10196,USB-C Charging Cable,1,11.95,2026-06-26 15:44:00,"29 Main St, Patna, BR",11.95,6,Jun,Patna
+10103,USB-C Charging Cable,1,11.95,2026-05-21 21:42:00,"124 Main St, Bengaluru, KA",11.95,5,May,Bengaluru
+10005,Bose SoundSport Headphones,1,99.99,2026-03-06 12:46:00,"762 Main St, Hyderabad, TS",99.99,3,Mar,Hyderabad
+10620,USB-C Charging Cable,1,11.95,2026-10-23 16:38:00,"167 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+11014,27in 4K Gaming Monitor,3,389.99,2026-01-09 10:35:00,"801 Main St, Mumbai, MH",1169.97,1,Jan,Mumbai
+10053,USB-C Charging Cable,4,11.95,2026-12-06 17:51:00,"991 Main St, Bengaluru, KA",47.8,12,Dec,Bengaluru
+10264,iPhone 15,2,799.0,2026-08-02 12:27:00,"850 Main St, Mumbai, MH",1598.0,8,Aug,Mumbai
+11104,USB-C Charging Cable,1,11.95,2026-12-18 15:16:00,"677 Main St, Hyderabad, TS",11.95,12,Dec,Hyderabad
+10444,Bose SoundSport Headphones,1,99.99,2026-06-12 21:58:00,"218 Main St, Hyderabad, TS",99.99,6,Jun,Hyderabad
+10995,MacBook Pro Laptop,3,1700.0,2026-06-02 12:55:00,"925 Main St, Mumbai, MH",5100.0,6,Jun,Mumbai
+10783,Bose SoundSport Headphones,2,99.99,2026-04-12 08:35:00,"818 Main St, Mumbai, MH",199.98,4,Apr,Mumbai
+10866,Bose SoundSport Headphones,1,99.99,2026-08-01 16:04:00,"451 Main St, Mumbai, MH",99.99,8,Aug,Mumbai
+10692,Bose SoundSport Headphones,1,99.99,2026-07-17 18:47:00,"519 Main St, Mumbai, MH",99.99,7,Jul,Mumbai
+10305,Bose SoundSport Headphones,1,99.99,2026-10-14 17:08:00,"772 Main St, Bengaluru, KA",99.99,10,Oct,Bengaluru
+10342,USB-C Charging Cable,1,11.95,2026-07-20 17:10:00,"822 Main St, Bengaluru, KA",11.95,7,Jul,Bengaluru
+10887,USB-C Charging Cable,1,11.95,2026-10-25 19:32:00,"525 Main St, Mumbai, MH",11.95,10,Oct,Mumbai
+10314,Wireless Mouse,2,29.99,2026-12-27 13:44:00,"765 Main St, Delhi, DL",59.98,12,Dec,Delhi
+10150,27in 4K Gaming Monitor,1,389.99,2026-05-09 21:29:00,"677 Main St, Chennai, TN",389.99,5,May,Chennai
+10125,USB-C Charging Cable,2,11.95,2026-04-08 13:22:00,"852 Main St, Bengaluru, KA",23.9,4,Apr,Bengaluru
+11074,27in 4K Gaming Monitor,2,389.99,2026-01-19 19:02:00,"748 Main St, Bengaluru, KA",779.98,1,Jan,Bengaluru
+10575,Lightning Charging Cable,2,14.95,2026-11-16 17:57:00,"735 Main St, Patna, BR",29.9,11,Nov,Patna
+10698,Wired Headphones,1,19.99,2026-09-19 13:58:00,"92 Main St, Mumbai, MH",19.99,9,Sep,Mumbai
+10665,MacBook Pro Laptop,1,1700.0,2026-02-23 17:09:00,"928 Main St, Hyderabad, TS",1700.0,2,Feb,Hyderabad
+10051,Wired Headphones,1,19.99,2026-12-26 11:27:00,"396 Main St, Bengaluru, KA",19.99,12,Dec,Bengaluru
+10727,Apple AirPods,1,150.0,2026-03-27 20:16:00,"705 Main St, Mumbai, MH",150.0,3,Mar,Mumbai
+10800,Wired Headphones,2,19.99,2026-12-14 09:03:00,"348 Main St, Pune, MH",39.98,12,Dec,Pune
+10834,Lightning Charging Cable,1,14.95,2026-03-17 16:55:00,"916 Main St, Kolkata, WB",14.95,3,Mar,Kolkata
+11164,USB-C Charging Cable,1,11.95,2026-10-22 08:28:00,"503 Main St, Chennai, TN",11.95,10,Oct,Chennai
+10143,Wired Headphones,1,19.99,2026-08-08 20:23:00,"56 Main St, Hyderabad, TS",19.99,8,Aug,Hyderabad
+10471,USB-C Charging Cable,1,11.95,2026-01-21 21:01:00,"373 Main St, Delhi, DL",11.95,1,Jan,Delhi
+10654,Wireless Mouse,1,29.99,2026-10-10 08:04:00,"578 Main St, Mumbai, MH",29.99,10,Oct,Mumbai
+10400,MacBook Pro Laptop,1,1700.0,2026-10-25 19:33:00,"19 Main St, Delhi, DL",1700.0,10,Oct,Delhi
+10919,iPhone 15,1,799.0,2026-11-09 10:17:00,"814 Main St, Pune, MH",799.0,11,Nov,Pune
+10937,USB-C Charging Cable,1,11.95,2026-01-07 20:23:00,"507 Main St, Chennai, TN",11.95,1,Jan,Chennai
+10321,Apple AirPods,2,150.0,2026-08-05 14:40:00,"473 Main St, Bengaluru, KA",300.0,8,Aug,Bengaluru
+10020,USB-C Charging Cable,1,11.95,2026-05-09 18:52:00,"108 Main St, Chennai, TN",11.95,5,May,Chennai
+10685,Bose SoundSport Headphones,1,99.99,2026-12-21 20:12:00,"489 Main St, Bengaluru, KA",99.99,12,Dec,Bengaluru
+10825,Bose SoundSport Headphones,2,99.99,2026-08-11 10:42:00,"794 Main St, Kolkata, WB",199.98,8,Aug,Kolkata
+10506,Mechanical Keyboard,1,89.5,2026-03-25 19:41:00,"492 Main St, Mumbai, MH",89.5,3,Mar,Mumbai
+10828,Lightning Charging Cable,1,14.95,2026-06-28 17:19:00,"996 Main St, Patna, BR",14.95,6,Jun,Patna
+11082,27in 4K Gaming Monitor,1,389.99,2026-02-06 08:54:00,"804 Main St, Mumbai, MH",389.99,2,Feb,Mumbai
+10408,USB-C Charging Cable,1,11.95,2026-01-06 11:37:00,"980 Main St, Hyderabad, TS",11.95,1,Jan,Hyderabad
+10818,USB-C Charging Cable,3,11.95,2026-06-26 16:12:00,"559 Main St, Mumbai, MH",35.849999999999994,6,Jun,Mumbai
+10538,USB-C Charging Cable,1,11.95,2026-04-05 10:02:00,"83 Main St, Bengaluru, KA",11.95,4,Apr,Bengaluru
+10759,Apple AirPods,1,150.0,2026-12-23 14:33:00,"358 Main St, Delhi, DL",150.0,12,Dec,Delhi
+11080,USB-C Charging Cable,1,11.95,2026-12-08 13:29:00,"889 Main St, Bengaluru, KA",11.95,12,Dec,Bengaluru
+10975,USB-C Charging Cable,1,11.95,2026-01-26 19:58:00,"499 Main St, Delhi, DL",11.95,1,Jan,Delhi
+10039,27in 4K Gaming Monitor,1,389.99,2026-10-15 16:31:00,"980 Main St, Delhi, DL",389.99,10,Oct,Delhi
+10176,USB-C Charging Cable,1,11.95,2026-03-09 17:40:00,"141 Main St, Bengaluru, KA",11.95,3,Mar,Bengaluru
+10246,Bose SoundSport Headphones,2,99.99,2026-12-21 19:46:00,"879 Main St, Hyderabad, TS",199.98,12,Dec,Hyderabad
+10811,USB-C Charging Cable,2,11.95,2026-12-25 15:52:00,"481 Main St, Chennai, TN",23.9,12,Dec,Chennai
+10985,Apple AirPods,1,150.0,2026-10-03 13:24:00,"961 Main St, Bengaluru, KA",150.0,10,Oct,Bengaluru
+10785,MacBook Pro Laptop,1,1700.0,2026-03-25 17:31:00,"828 Main St, Chennai, TN",1700.0,3,Mar,Chennai
+11197,USB-C Charging Cable,1,11.95,2026-12-05 19:31:00,"944 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10490,Apple AirPods,2,150.0,2026-12-11 13:49:00,"711 Main St, Bengaluru, KA",300.0,12,Dec,Bengaluru
+10155,USB-C Charging Cable,1,11.95,2026-12-26 08:18:00,"808 Main St, Patna, BR",11.95,12,Dec,Patna
+10639,Apple AirPods,1,150.0,2026-05-26 11:28:00,"800 Main St, Kolkata, WB",150.0,5,May,Kolkata
+10663,USB-C Charging Cable,1,11.95,2026-09-02 16:36:00,"39 Main St, Delhi, DL",11.95,9,Sep,Delhi
+10854,Lightning Charging Cable,2,14.95,2026-12-27 18:59:00,"133 Main St, Patna, BR",29.9,12,Dec,Patna
+10288,USB-C Charging Cable,1,11.95,2026-08-04 14:32:00,"726 Main St, Mumbai, MH",11.95,8,Aug,Mumbai
+10626,Apple AirPods,1,150.0,2026-06-09 14:03:00,"472 Main St, Bengaluru, KA",150.0,6,Jun,Bengaluru
+11138,Lightning Charging Cable,1,14.95,2026-08-12 21:21:00,"16 Main St, Delhi, DL",14.95,8,Aug,Delhi
+10686,MacBook Pro Laptop,1,1700.0,2026-08-18 10:22:00,"898 Main St, Chennai, TN",1700.0,8,Aug,Chennai
+11028,Lightning Charging Cable,1,14.95,2026-11-23 19:53:00,"391 Main St, Mumbai, MH",14.95,11,Nov,Mumbai
+10893,USB-C Charging Cable,2,11.95,2026-11-28 17:22:00,"887 Main St, Delhi, DL",23.9,11,Nov,Delhi
+10570,MacBook Pro Laptop,1,1700.0,2026-06-22 16:58:00,"673 Main St, Bengaluru, KA",1700.0,6,Jun,Bengaluru
+11177,USB-C Charging Cable,4,11.95,2026-11-18 18:34:00,"826 Main St, Bengaluru, KA",47.8,11,Nov,Bengaluru
+10735,Wired Headphones,1,19.99,2026-06-12 11:36:00,"22 Main St, Bengaluru, KA",19.99,6,Jun,Bengaluru
+10793,Mechanical Keyboard,3,89.5,2026-08-01 21:39:00,"995 Main St, Hyderabad, TS",268.5,8,Aug,Hyderabad
+10018,USB-C Charging Cable,1,11.95,2026-08-03 14:28:00,"805 Main St, Mumbai, MH",11.95,8,Aug,Mumbai
+10128,MacBook Pro Laptop,2,1700.0,2026-11-19 08:32:00,"162 Main St, Mumbai, MH",3400.0,11,Nov,Mumbai
+10323,Mechanical Keyboard,1,89.5,2026-10-08 11:33:00,"186 Main St, Mumbai, MH",89.5,10,Oct,Mumbai
+10256,27in 4K Gaming Monitor,2,389.99,2026-08-24 14:35:00,"517 Main St, Bengaluru, KA",779.98,8,Aug,Bengaluru
+10965,Apple AirPods,4,150.0,2026-05-21 20:05:00,"586 Main St, Mumbai, MH",600.0,5,May,Mumbai
+11191,MacBook Pro Laptop,2,1700.0,2026-02-19 09:51:00,"780 Main St, Bengaluru, KA",3400.0,2,Feb,Bengaluru
+10191,Lightning Charging Cable,2,14.95,2026-02-11 19:21:00,"262 Main St, Mumbai, MH",29.9,2,Feb,Mumbai
+10116,Lightning Charging Cable,1,14.95,2026-11-15 09:48:00,"368 Main St, Hyderabad, TS",14.95,11,Nov,Hyderabad
+11194,Mechanical Keyboard,1,89.5,2026-09-12 14:44:00,"192 Main St, Kolkata, WB",89.5,9,Sep,Kolkata
+10910,MacBook Pro Laptop,2,1700.0,2026-06-25 08:09:00,"79 Main St, Delhi, DL",3400.0,6,Jun,Delhi
+10607,MacBook Pro Laptop,1,1700.0,2026-04-20 12:22:00,"63 Main St, Mumbai, MH",1700.0,4,Apr,Mumbai
+10181,Wired Headphones,2,19.99,2026-06-18 09:35:00,"852 Main St, Hyderabad, TS",39.98,6,Jun,Hyderabad
+10302,Wired Headphones,1,19.99,2026-08-22 13:35:00,"455 Main St, Delhi, DL",19.99,8,Aug,Delhi
+10497,USB-C Charging Cable,1,11.95,2026-09-15 10:09:00,"23 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10349,Apple AirPods,1,150.0,2026-06-20 15:58:00,"73 Main St, Bengaluru, KA",150.0,6,Jun,Bengaluru
+11047,Lightning Charging Cable,2,14.95,2026-04-08 18:16:00,"246 Main St, Delhi, DL",29.9,4,Apr,Delhi
+11006,Lightning Charging Cable,1,14.95,2026-10-21 12:03:00,"179 Main St, Kolkata, WB",14.95,10,Oct,Kolkata
+10745,USB-C Charging Cable,1,11.95,2026-04-17 18:01:00,"547 Main St, Mumbai, MH",11.95,4,Apr,Mumbai
+11093,27in 4K Gaming Monitor,4,389.99,2026-09-18 12:09:00,"749 Main St, Mumbai, MH",1559.96,9,Sep,Mumbai
+10978,USB-C Charging Cable,1,11.95,2026-01-21 20:59:00,"58 Main St, Delhi, DL",11.95,1,Jan,Delhi
+10518,USB-C Charging Cable,2,11.95,2026-11-14 17:28:00,"355 Main St, Patna, BR",23.9,11,Nov,Patna
+10373,Wired Headphones,4,19.99,2026-02-09 19:48:00,"82 Main St, Chennai, TN",79.96,2,Feb,Chennai
+10046,27in 4K Gaming Monitor,4,389.99,2026-10-25 10:19:00,"141 Main St, Mumbai, MH",1559.96,10,Oct,Mumbai
+10477,Lightning Charging Cable,2,14.95,2026-02-06 21:07:00,"501 Main St, Bengaluru, KA",29.9,2,Feb,Bengaluru
+10158,USB-C Charging Cable,3,11.95,2026-11-02 10:41:00,"703 Main St, Bengaluru, KA",35.849999999999994,11,Nov,Bengaluru
+11058,Lightning Charging Cable,1,14.95,2026-06-24 14:52:00,"829 Main St, Mumbai, MH",14.95,6,Jun,Mumbai
+10172,Mechanical Keyboard,1,89.5,2026-01-11 17:43:00,"114 Main St, Chennai, TN",89.5,1,Jan,Chennai
+10017,27in 4K Gaming Monitor,1,389.99,2026-05-17 21:53:00,"660 Main St, Delhi, DL",389.99,5,May,Delhi
+10512,Mechanical Keyboard,3,89.5,2026-07-06 08:47:00,"443 Main St, Mumbai, MH",268.5,7,Jul,Mumbai
+10192,USB-C Charging Cable,1,11.95,2026-12-20 19:32:00,"690 Main St, Mumbai, MH",11.95,12,Dec,Mumbai
+10547,MacBook Pro Laptop,2,1700.0,2026-02-14 15:26:00,"456 Main St, Pune, MH",3400.0,2,Feb,Pune
+10516,Lightning Charging Cable,2,14.95,2026-01-08 10:26:00,"23 Main St, Mumbai, MH",29.9,1,Jan,Mumbai
+11001,Wired Headphones,1,19.99,2026-03-03 09:44:00,"973 Main St, Chennai, TN",19.99,3,Mar,Chennai
+10960,Wired Headphones,1,19.99,2026-10-27 12:29:00,"57 Main St, Delhi, DL",19.99,10,Oct,Delhi
+10829,USB-C Charging Cable,1,11.95,2026-10-05 21:30:00,"56 Main St, Delhi, DL",11.95,10,Oct,Delhi
+11007,27in 4K Gaming Monitor,2,389.99,2026-10-10 21:06:00,"280 Main St, Delhi, DL",779.98,10,Oct,Delhi
+10481,USB-C Charging Cable,1,11.95,2026-09-19 11:46:00,"546 Main St, Delhi, DL",11.95,9,Sep,Delhi
+11140,Lightning Charging Cable,1,14.95,2026-09-14 21:57:00,"988 Main St, Kolkata, WB",14.95,9,Sep,Kolkata
+10284,Mechanical Keyboard,1,89.5,2026-02-01 19:31:00,"587 Main St, Chennai, TN",89.5,2,Feb,Chennai
+11041,Bose SoundSport Headphones,1,99.99,2026-08-19 12:08:00,"228 Main St, Delhi, DL",99.99,8,Aug,Delhi
+10798,USB-C Charging Cable,1,11.95,2026-08-20 08:33:00,"698 Main St, Mumbai, MH",11.95,8,Aug,Mumbai
+11158,Apple AirPods,1,150.0,2026-12-08 20:56:00,"393 Main St, Bengaluru, KA",150.0,12,Dec,Bengaluru
+10226,USB-C Charging Cable,1,11.95,2026-04-18 09:09:00,"508 Main St, Kolkata, WB",11.95,4,Apr,Kolkata
+10027,Wired Headphones,1,19.99,2026-04-15 13:12:00,"466 Main St, Mumbai, MH",19.99,4,Apr,Mumbai
+10283,Apple AirPods,2,150.0,2026-06-15 09:06:00,"254 Main St, Bengaluru, KA",300.0,6,Jun,Bengaluru
+11161,Mechanical Keyboard,1,89.5,2026-11-23 12:37:00,"808 Main St, Mumbai, MH",89.5,11,Nov,Mumbai
+10438,Wired Headphones,2,19.99,2026-11-17 11:15:00,"22 Main St, Hyderabad, TS",39.98,11,Nov,Hyderabad
+11179,Lightning Charging Cable,1,14.95,2026-11-19 15:04:00,"571 Main St, Chennai, TN",14.95,11,Nov,Chennai
+10365,iPhone 15,2,799.0,2026-12-15 10:39:00,"860 Main St, Bengaluru, KA",1598.0,12,Dec,Bengaluru
+10230,Wired Headphones,1,19.99,2026-09-22 12:52:00,"926 Main St, Hyderabad, TS",19.99,9,Sep,Hyderabad
+10670,Lightning Charging Cable,1,14.95,2026-05-05 12:20:00,"322 Main St, Mumbai, MH",14.95,5,May,Mumbai
+10750,USB-C Charging Cable,1,11.95,2026-09-08 15:58:00,"91 Main St, Hyderabad, TS",11.95,9,Sep,Hyderabad
+11192,Bose SoundSport Headphones,1,99.99,2026-09-23 15:23:00,"835 Main St, Pune, MH",99.99,9,Sep,Pune
+10375,Wired Headphones,1,19.99,2026-02-20 11:51:00,"834 Main St, Mumbai, MH",19.99,2,Feb,Mumbai
+10470,USB-C Charging Cable,1,11.95,2026-12-09 19:15:00,"374 Main St, Delhi, DL",11.95,12,Dec,Delhi
+10883,MacBook Pro Laptop,1,1700.0,2026-01-08 19:29:00,"216 Main St, Kolkata, WB",1700.0,1,Jan,Kolkata
+11193,MacBook Pro Laptop,1,1700.0,2026-06-07 08:24:00,"225 Main St, Chennai, TN",1700.0,6,Jun,Chennai
+10688,iPhone 15,1,799.0,2026-05-10 19:49:00,"792 Main St, Chennai, TN",799.0,5,May,Chennai
+10033,Bose SoundSport Headphones,1,99.99,2026-02-03 08:24:00,"955 Main St, Chennai, TN",99.99,2,Feb,Chennai
+10640,Apple AirPods,1,150.0,2026-06-27 12:23:00,"456 Main St, Delhi, DL",150.0,6,Jun,Delhi
+11050,Wired Headphones,1,19.99,2026-01-25 18:40:00,"838 Main St, Delhi, DL",19.99,1,Jan,Delhi
+10195,MacBook Pro Laptop,1,1700.0,2026-06-06 11:22:00,"283 Main St, Pune, MH",1700.0,6,Jun,Pune
+11117,Apple AirPods,1,150.0,2026-02-02 20:17:00,"470 Main St, Kolkata, WB",150.0,2,Feb,Kolkata
+11125,USB-C Charging Cable,2,11.95,2026-10-09 18:59:00,"373 Main St, Delhi, DL",23.9,10,Oct,Delhi
+10974,USB-C Charging Cable,1,11.95,2026-04-21 09:40:00,"681 Main St, Hyderabad, TS",11.95,4,Apr,Hyderabad
+10504,Mechanical Keyboard,1,89.5,2026-11-19 15:20:00,"398 Main St, Mumbai, MH",89.5,11,Nov,Mumbai
+10916,Bose SoundSport Headphones,2,99.99,2026-07-09 19:27:00,"577 Main St, Chennai, TN",199.98,7,Jul,Chennai
+11000,iPhone 15,2,799.0,2026-07-08 17:24:00,"571 Main St, Bengaluru, KA",1598.0,7,Jul,Bengaluru
+11195,USB-C Charging Cable,1,11.95,2026-01-15 09:54:00,"578 Main St, Pune, MH",11.95,1,Jan,Pune
+11099,USB-C Charging Cable,2,11.95,2026-11-09 11:45:00,"671 Main St, Mumbai, MH",23.9,11,Nov,Mumbai
+10801,USB-C Charging Cable,3,11.95,2026-10-04 09:23:00,"807 Main St, Hyderabad, TS",35.849999999999994,10,Oct,Hyderabad
+10580,Lightning Charging Cable,1,14.95,2026-04-15 20:55:00,"965 Main St, Mumbai, MH",14.95,4,Apr,Mumbai
+10161,iPhone 15,2,799.0,2026-06-26 17:53:00,"836 Main St, Pune, MH",1598.0,6,Jun,Pune
+10681,Apple AirPods,1,150.0,2026-11-25 19:35:00,"841 Main St, Delhi, DL",150.0,11,Nov,Delhi
+10957,Apple AirPods,1,150.0,2026-08-05 13:34:00,"167 Main St, Delhi, DL",150.0,8,Aug,Delhi
+11142,Lightning Charging Cable,1,14.95,2026-06-24 10:12:00,"625 Main St, Mumbai, MH",14.95,6,Jun,Mumbai
+10163,USB-C Charging Cable,1,11.95,2026-09-26 21:38:00,"121 Main St, Bengaluru, KA",11.95,9,Sep,Bengaluru
+10822,27in 4K Gaming Monitor,1,389.99,2026-01-06 16:11:00,"212 Main St, Mumbai, MH",389.99,1,Jan,Mumbai
+10706,MacBook Pro Laptop,1,1700.0,2026-12-04 13:20:00,"600 Main St, Pune, MH",1700.0,12,Dec,Pune
+11102,Lightning Charging Cable,1,14.95,2026-12-26 10:45:00,"72 Main St, Delhi, DL",14.95,12,Dec,Delhi
+10878,Lightning Charging Cable,1,14.95,2026-10-06 12:18:00,"174 Main St, Hyderabad, TS",14.95,10,Oct,Hyderabad
+10896,Apple AirPods,1,150.0,2026-04-20 13:18:00,"83 Main St, Delhi, DL",150.0,4,Apr,Delhi
+10914,Mechanical Keyboard,1,89.5,2026-06-24 20:57:00,"214 Main St, Pune, MH",89.5,6,Jun,Pune
+10153,Wired Headphones,2,19.99,2026-03-13 20:19:00,"690 Main St, Hyderabad, TS",39.98,3,Mar,Hyderabad
+11002,27in 4K Gaming Monitor,2,389.99,2026-08-09 20:27:00,"986 Main St, Pune, MH",779.98,8,Aug,Pune
+11157,27in 4K Gaming Monitor,1,389.99,2026-03-14 12:49:00,"775 Main St, Bengaluru, KA",389.99,3,Mar,Bengaluru
+10510,Lightning Charging Cable,1,14.95,2026-10-03 11:54:00,"639 Main St, Bengaluru, KA",14.95,10,Oct,Bengaluru
+10112,USB-C Charging Cable,1,11.95,2026-03-21 14:14:00,"717 Main St, Kolkata, WB",11.95,3,Mar,Kolkata
+10227,USB-C Charging Cable,2,11.95,2026-12-06 17:52:00,"530 Main St, Delhi, DL",23.9,12,Dec,Delhi
+11009,USB-C Charging Cable,3,11.95,2026-04-17 12:08:00,"857 Main St, Delhi, DL",35.849999999999994,4,Apr,Delhi
+10852,Lightning Charging Cable,2,14.95,2026-10-03 19:15:00,"870 Main St, Delhi, DL",29.9,10,Oct,Delhi
+10104,27in 4K Gaming Monitor,1,389.99,2026-08-21 17:18:00,"680 Main St, Delhi, DL",389.99,8,Aug,Delhi
+10422,Lightning Charging Cable,2,14.95,2026-11-23 12:43:00,"167 Main St, Delhi, DL",29.9,11,Nov,Delhi
+10420,Lightning Charging Cable,1,14.95,2026-10-21 20:28:00,"896 Main St, Patna, BR",14.95,10,Oct,Patna
+10968,iPhone 15,1,799.0,2026-05-26 19:09:00,"737 Main St, Bengaluru, KA",799.0,5,May,Bengaluru
+10625,Apple AirPods,1,150.0,2026-09-28 15:26:00,"308 Main St, Bengaluru, KA",150.0,9,Sep,Bengaluru
+10587,Bose SoundSport Headphones,1,99.99,2026-02-18 16:55:00,"360 Main St, Bengaluru, KA",99.99,2,Feb,Bengaluru
+11112,Apple AirPods,1,150.0,2026-04-22 10:27:00,"689 Main St, Delhi, DL",150.0,4,Apr,Delhi
+10920,USB-C Charging Cable,3,11.95,2026-03-03 18:25:00,"696 Main St, Chennai, TN",35.849999999999994,3,Mar,Chennai
+10673,Lightning Charging Cable,1,14.95,2026-02-28 11:50:00,"808 Main St, Delhi, DL",14.95,2,Feb,Delhi
+10120,Wired Headphones,1,19.99,2026-08-25 19:11:00,"188 Main St, Delhi, DL",19.99,8,Aug,Delhi
+10054,iPhone 15,1,799.0,2026-12-15 15:52:00,"224 Main St, Mumbai, MH",799.0,12,Dec,Mumbai
+10404,USB-C Charging Cable,1,11.95,2026-11-11 12:20:00,"330 Main St, Delhi, DL",11.95,11,Nov,Delhi
+10460,Apple AirPods,2,150.0,2026-02-28 09:03:00,"205 Main St, Delhi, DL",300.0,2,Feb,Delhi
+10208,USB-C Charging Cable,1,11.95,2026-10-23 10:43:00,"219 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+11146,Lightning Charging Cable,1,14.95,2026-11-23 08:42:00,"608 Main St, Bengaluru, KA",14.95,11,Nov,Bengaluru
+10659,USB-C Charging Cable,2,11.95,2026-09-15 19:56:00,"763 Main St, Mumbai, MH",23.9,9,Sep,Mumbai
+10233,27in 4K Gaming Monitor,1,389.99,2026-09-09 08:12:00,"148 Main St, Bengaluru, KA",389.99,9,Sep,Bengaluru
+10009,iPhone 15,1,799.0,2026-09-11 15:38:00,"505 Main St, Bengaluru, KA",799.0,9,Sep,Bengaluru
+10160,Bose SoundSport Headphones,1,99.99,2026-10-07 10:36:00,"465 Main St, Mumbai, MH",99.99,10,Oct,Mumbai
+10037,USB-C Charging Cable,2,11.95,2026-05-28 09:54:00,"488 Main St, Mumbai, MH",23.9,5,May,Mumbai
+10453,USB-C Charging Cable,1,11.95,2026-07-16 09:22:00,"689 Main St, Pune, MH",11.95,7,Jul,Pune
+10652,USB-C Charging Cable,1,11.95,2026-08-19 09:22:00,"537 Main St, Pune, MH",11.95,8,Aug,Pune
+10254,Apple AirPods,1,150.0,2026-05-20 12:42:00,"445 Main St, Mumbai, MH",150.0,5,May,Mumbai
+10304,Apple AirPods,1,150.0,2026-09-15 09:50:00,"967 Main St, Kolkata, WB",150.0,9,Sep,Kolkata
+10897,USB-C Charging Cable,2,11.95,2026-05-18 11:53:00,"196 Main St, Hyderabad, TS",23.9,5,May,Hyderabad
+11187,iPhone 15,1,799.0,2026-10-01 20:22:00,"974 Main St, Mumbai, MH",799.0,10,Oct,Mumbai
+10881,27in 4K Gaming Monitor,2,389.99,2026-04-21 21:58:00,"176 Main St, Patna, BR",779.98,4,Apr,Patna
+10572,iPhone 15,1,799.0,2026-11-02 21:40:00,"609 Main St, Bengaluru, KA",799.0,11,Nov,Bengaluru
+10624,Lightning Charging Cable,1,14.95,2026-07-22 16:56:00,"763 Main St, Mumbai, MH",14.95,7,Jul,Mumbai
+10346,Wired Headphones,1,19.99,2026-09-01 15:21:00,"280 Main St, Bengaluru, KA",19.99,9,Sep,Bengaluru
+11042,USB-C Charging Cable,1,11.95,2026-11-05 08:26:00,"21 Main St, Hyderabad, TS",11.95,11,Nov,Hyderabad
+11037,USB-C Charging Cable,2,11.95,2026-06-28 14:14:00,"83 Main St, Hyderabad, TS",23.9,6,Jun,Hyderabad
+10263,USB-C Charging Cable,1,11.95,2026-03-21 16:54:00,"85 Main St, Pune, MH",11.95,3,Mar,Pune
+10611,Wireless Mouse,1,29.99,2026-01-22 21:49:00,"144 Main St, Hyderabad, TS",29.99,1,Jan,Hyderabad
+10298,USB-C Charging Cable,1,11.95,2026-04-05 17:52:00,"554 Main St, Hyderabad, TS",11.95,4,Apr,Hyderabad
+10990,Wired Headphones,1,19.99,2026-11-20 08:21:00,"582 Main St, Pune, MH",19.99,11,Nov,Pune
+10415,Lightning Charging Cable,3,14.95,2026-09-10 19:30:00,"358 Main St, Mumbai, MH",44.849999999999994,9,Sep,Mumbai
+10151,USB-C Charging Cable,1,11.95,2026-12-13 21:08:00,"598 Main St, Patna, BR",11.95,12,Dec,Patna
+10473,Lightning Charging Cable,1,14.95,2026-01-09 12:54:00,"661 Main St, Pune, MH",14.95,1,Jan,Pune
+10641,Lightning Charging Cable,1,14.95,2026-01-05 10:23:00,"118 Main St, Mumbai, MH",14.95,1,Jan,Mumbai
+11141,27in 4K Gaming Monitor,2,389.99,2026-11-17 10:56:00,"575 Main St, Bengaluru, KA",779.98,11,Nov,Bengaluru
+10551,USB-C Charging Cable,1,11.95,2026-08-11 11:17:00,"330 Main St, Chennai, TN",11.95,8,Aug,Chennai
+10929,iPhone 15,1,799.0,2026-09-28 09:02:00,"813 Main St, Mumbai, MH",799.0,9,Sep,Mumbai
+10489,USB-C Charging Cable,1,11.95,2026-12-13 14:23:00,"315 Main St, Patna, BR",11.95,12,Dec,Patna
+11092,MacBook Pro Laptop,1,1700.0,2026-09-15 10:02:00,"898 Main St, Hyderabad, TS",1700.0,9,Sep,Hyderabad
+10147,Wired Headphones,1,19.99,2026-09-02 20:03:00,"715 Main St, Delhi, DL",19.99,9,Sep,Delhi
+10403,27in 4K Gaming Monitor,1,389.99,2026-08-15 15:57:00,"632 Main St, Hyderabad, TS",389.99,8,Aug,Hyderabad
+10955,Lightning Charging Cable,1,14.95,2026-07-05 10:18:00,"392 Main St, Delhi, DL",14.95,7,Jul,Delhi
+11136,USB-C Charging Cable,1,11.95,2026-02-20 10:17:00,"662 Main St, Patna, BR",11.95,2,Feb,Patna
+10660,27in 4K Gaming Monitor,1,389.99,2026-09-17 13:59:00,"611 Main St, Bengaluru, KA",389.99,9,Sep,Bengaluru
+10464,Lightning Charging Cable,1,14.95,2026-09-09 12:58:00,"764 Main St, Delhi, DL",14.95,9,Sep,Delhi
+10187,Wired Headphones,1,19.99,2026-11-20 13:37:00,"473 Main St, Bengaluru, KA",19.99,11,Nov,Bengaluru
+10609,Mechanical Keyboard,1,89.5,2026-08-22 16:19:00,"344 Main St, Bengaluru, KA",89.5,8,Aug,Bengaluru
+10144,Bose SoundSport Headphones,1,99.99,2026-05-18 17:43:00,"534 Main St, Hyderabad, TS",99.99,5,May,Hyderabad
+10752,USB-C Charging Cable,1,11.95,2026-12-12 08:00:00,"365 Main St, Bengaluru, KA",11.95,12,Dec,Bengaluru
+10982,Bose SoundSport Headphones,1,99.99,2026-11-13 11:00:00,"443 Main St, Mumbai, MH",99.99,11,Nov,Mumbai
+10198,Lightning Charging Cable,1,14.95,2026-12-26 11:33:00,"279 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10884,Lightning Charging Cable,1,14.95,2026-02-21 09:46:00,"291 Main St, Delhi, DL",14.95,2,Feb,Delhi
+10280,27in 4K Gaming Monitor,2,389.99,2026-11-18 15:33:00,"86 Main St, Hyderabad, TS",779.98,11,Nov,Hyderabad
+10294,Lightning Charging Cable,1,14.95,2026-06-14 21:11:00,"377 Main St, Delhi, DL",14.95,6,Jun,Delhi
+11100,MacBook Pro Laptop,1,1700.0,2026-06-09 14:07:00,"384 Main St, Hyderabad, TS",1700.0,6,Jun,Hyderabad
+10401,MacBook Pro Laptop,1,1700.0,2026-02-07 08:14:00,"58 Main St, Delhi, DL",1700.0,2,Feb,Delhi
+10123,Wired Headphones,1,19.99,2026-05-06 16:16:00,"840 Main St, Bengaluru, KA",19.99,5,May,Bengaluru
+10203,Wireless Mouse,1,29.99,2026-03-14 17:35:00,"835 Main St, Pune, MH",29.99,3,Mar,Pune
+10836,Wired Headphones,1,19.99,2026-07-06 19:50:00,"374 Main St, Bengaluru, KA",19.99,7,Jul,Bengaluru
+10247,Bose SoundSport Headphones,2,99.99,2026-07-26 15:37:00,"56 Main St, Hyderabad, TS",199.98,7,Jul,Hyderabad
+11151,Apple AirPods,2,150.0,2026-10-15 10:14:00,"552 Main St, Chennai, TN",300.0,10,Oct,Chennai
+10385,iPhone 15,1,799.0,2026-10-01 19:49:00,"637 Main St, Mumbai, MH",799.0,10,Oct,Mumbai
+10855,MacBook Pro Laptop,2,1700.0,2026-04-02 08:32:00,"19 Main St, Delhi, DL",3400.0,4,Apr,Delhi
+10220,USB-C Charging Cable,1,11.95,2026-11-08 16:34:00,"245 Main St, Chennai, TN",11.95,11,Nov,Chennai
+10642,iPhone 15,1,799.0,2026-05-04 19:41:00,"326 Main St, Bengaluru, KA",799.0,5,May,Bengaluru
+10002,Lightning Charging Cable,3,14.95,2026-12-07 15:25:00,"142 Main St, Bengaluru, KA",44.849999999999994,12,Dec,Bengaluru
+10113,Lightning Charging Cable,1,14.95,2026-12-18 08:50:00,"611 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10699,MacBook Pro Laptop,1,1700.0,2026-03-04 13:46:00,"234 Main St, Bengaluru, KA",1700.0,3,Mar,Bengaluru
+10952,Bose SoundSport Headphones,3,99.99,2026-10-22 18:53:00,"997 Main St, Delhi, DL",299.96999999999997,10,Oct,Delhi
+11090,USB-C Charging Cable,1,11.95,2026-04-09 09:55:00,"990 Main St, Chennai, TN",11.95,4,Apr,Chennai
+10442,USB-C Charging Cable,1,11.95,2026-12-08 17:47:00,"841 Main St, Hyderabad, TS",11.95,12,Dec,Hyderabad
+10664,Lightning Charging Cable,1,14.95,2026-04-01 10:56:00,"368 Main St, Hyderabad, TS",14.95,4,Apr,Hyderabad
+11107,27in 4K Gaming Monitor,1,389.99,2026-06-04 08:42:00,"877 Main St, Bengaluru, KA",389.99,6,Jun,Bengaluru
+10318,Lightning Charging Cable,1,14.95,2026-03-02 10:39:00,"605 Main St, Bengaluru, KA",14.95,3,Mar,Bengaluru
+10649,USB-C Charging Cable,1,11.95,2026-11-10 11:52:00,"227 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+10710,Bose SoundSport Headphones,1,99.99,2026-10-04 10:48:00,"391 Main St, Delhi, DL",99.99,10,Oct,Delhi
+10973,Lightning Charging Cable,4,14.95,2026-10-13 11:05:00,"266 Main St, Bengaluru, KA",59.8,10,Oct,Bengaluru
+10628,Lightning Charging Cable,1,14.95,2026-10-09 21:14:00,"829 Main St, Pune, MH",14.95,10,Oct,Pune
+10633,USB-C Charging Cable,1,11.95,2026-08-25 18:46:00,"760 Main St, Hyderabad, TS",11.95,8,Aug,Hyderabad
+11183,iPhone 15,1,799.0,2026-09-13 20:59:00,"32 Main St, Bengaluru, KA",799.0,9,Sep,Bengaluru
+11118,Lightning Charging Cable,1,14.95,2026-11-11 21:55:00,"468 Main St, Mumbai, MH",14.95,11,Nov,Mumbai
+10796,Lightning Charging Cable,3,14.95,2026-11-12 20:32:00,"623 Main St, Bengaluru, KA",44.849999999999994,11,Nov,Bengaluru
+10646,Mechanical Keyboard,2,89.5,2026-12-04 16:56:00,"929 Main St, Chennai, TN",179.0,12,Dec,Chennai
+11013,iPhone 15,2,799.0,2026-12-09 11:09:00,"239 Main St, Mumbai, MH",1598.0,12,Dec,Mumbai
+10557,Bose SoundSport Headphones,2,99.99,2026-03-16 21:26:00,"890 Main St, Kolkata, WB",199.98,3,Mar,Kolkata
+10682,USB-C Charging Cable,1,11.95,2026-04-02 11:46:00,"360 Main St, Delhi, DL",11.95,4,Apr,Delhi
+10578,MacBook Pro Laptop,1,1700.0,2026-12-14 19:21:00,"306 Main St, Mumbai, MH",1700.0,12,Dec,Mumbai
+10525,USB-C Charging Cable,1,11.95,2026-11-26 12:08:00,"181 Main St, Patna, BR",11.95,11,Nov,Patna
+11060,Lightning Charging Cable,1,14.95,2026-09-05 12:46:00,"482 Main St, Bengaluru, KA",14.95,9,Sep,Bengaluru
+10541,iPhone 15,1,799.0,2026-12-04 18:52:00,"506 Main St, Mumbai, MH",799.0,12,Dec,Mumbai
+10749,Bose SoundSport Headphones,1,99.99,2026-12-20 16:38:00,"385 Main St, Hyderabad, TS",99.99,12,Dec,Hyderabad
+11121,Bose SoundSport Headphones,2,99.99,2026-12-17 09:01:00,"921 Main St, Chennai, TN",199.98,12,Dec,Chennai
+10485,Lightning Charging Cable,1,14.95,2026-09-13 09:38:00,"20 Main St, Delhi, DL",14.95,9,Sep,Delhi
+10096,Bose SoundSport Headphones,2,99.99,2026-08-09 08:43:00,"187 Main St, Mumbai, MH",199.98,8,Aug,Mumbai
+11021,USB-C Charging Cable,1,11.95,2026-10-18 09:05:00,"74 Main St, Mumbai, MH",11.95,10,Oct,Mumbai
+10564,USB-C Charging Cable,1,11.95,2026-01-11 15:25:00,"893 Main St, Pune, MH",11.95,1,Jan,Pune
+10743,MacBook Pro Laptop,1,1700.0,2026-10-02 21:40:00,"220 Main St, Pune, MH",1700.0,10,Oct,Pune
+10864,Apple AirPods,1,150.0,2026-07-25 14:05:00,"960 Main St, Hyderabad, TS",150.0,7,Jul,Hyderabad
+10892,USB-C Charging Cable,1,11.95,2026-11-12 18:14:00,"315 Main St, Mumbai, MH",11.95,11,Nov,Mumbai
+11039,MacBook Pro Laptop,1,1700.0,2026-02-24 15:28:00,"707 Main St, Mumbai, MH",1700.0,2,Feb,Mumbai
+10207,MacBook Pro Laptop,1,1700.0,2026-02-12 14:05:00,"137 Main St, Mumbai, MH",1700.0,2,Feb,Mumbai
+10393,Lightning Charging Cable,1,14.95,2026-06-18 10:10:00,"791 Main St, Mumbai, MH",14.95,6,Jun,Mumbai
+10795,iPhone 15,1,799.0,2026-01-16 21:57:00,"659 Main St, Pune, MH",799.0,1,Jan,Pune
+10871,Lightning Charging Cable,1,14.95,2026-06-16 18:53:00,"727 Main St, Bengaluru, KA",14.95,6,Jun,Bengaluru
+10398,Mechanical Keyboard,1,89.5,2026-07-25 13:37:00,"347 Main St, Mumbai, MH",89.5,7,Jul,Mumbai
+10767,USB-C Charging Cable,1,11.95,2026-11-16 18:19:00,"442 Main St, Hyderabad, TS",11.95,11,Nov,Hyderabad
+11111,27in 4K Gaming Monitor,1,389.99,2026-11-02 15:59:00,"922 Main St, Bengaluru, KA",389.99,11,Nov,Bengaluru
+11029,27in 4K Gaming Monitor,1,389.99,2026-05-02 09:49:00,"610 Main St, Bengaluru, KA",389.99,5,May,Bengaluru
+10643,Lightning Charging Cable,1,14.95,2026-04-18 08:03:00,"177 Main St, Chennai, TN",14.95,4,Apr,Chennai
+10613,Mechanical Keyboard,1,89.5,2026-09-12 16:44:00,"114 Main St, Kolkata, WB",89.5,9,Sep,Kolkata
+10961,Lightning Charging Cable,1,14.95,2026-02-21 21:52:00,"337 Main St, Mumbai, MH",14.95,2,Feb,Mumbai
+10726,Wired Headphones,2,19.99,2026-11-12 20:56:00,"318 Main St, Hyderabad, TS",39.98,11,Nov,Hyderabad
+10684,USB-C Charging Cable,1,11.95,2026-10-07 19:04:00,"811 Main St, Bengaluru, KA",11.95,10,Oct,Bengaluru
+10099,Bose SoundSport Headphones,1,99.99,2026-01-25 13:27:00,"163 Main St, Mumbai, MH",99.99,1,Jan,Mumbai
+10805,Lightning Charging Cable,1,14.95,2026-07-13 08:05:00,"208 Main St, Bengaluru, KA",14.95,7,Jul,Bengaluru
+10407,Wired Headphones,1,19.99,2026-06-12 12:05:00,"804 Main St, Mumbai, MH",19.99,6,Jun,Mumbai
+10503,USB-C Charging Cable,1,11.95,2026-05-21 10:42:00,"846 Main St, Pune, MH",11.95,5,May,Pune
+11072,Wired Headphones,1,19.99,2026-04-19 17:10:00,"340 Main St, Chennai, TN",19.99,4,Apr,Chennai
+11057,Mechanical Keyboard,1,89.5,2026-11-03 18:48:00,"996 Main St, Chennai, TN",89.5,11,Nov,Chennai
+10930,Wired Headphones,1,19.99,2026-04-01 11:09:00,"297 Main St, Pune, MH",19.99,4,Apr,Pune
+10780,Lightning Charging Cable,1,14.95,2026-09-20 20:02:00,"908 Main St, Kolkata, WB",14.95,9,Sep,Kolkata
+10201,Lightning Charging Cable,1,14.95,2026-09-28 15:07:00,"319 Main St, Kolkata, WB",14.95,9,Sep,Kolkata
+10135,iPhone 15,3,799.0,2026-12-15 19:46:00,"799 Main St, Mumbai, MH",2397.0,12,Dec,Mumbai
+11052,Lightning Charging Cable,1,14.95,2026-08-11 20:49:00,"350 Main St, Bengaluru, KA",14.95,8,Aug,Bengaluru
+10041,USB-C Charging Cable,3,11.95,2026-03-05 18:09:00,"569 Main St, Mumbai, MH",35.849999999999994,3,Mar,Mumbai
+11018,USB-C Charging Cable,1,11.95,2026-08-16 20:41:00,"89 Main St, Chennai, TN",11.95,8,Aug,Chennai
+10231,USB-C Charging Cable,1,11.95,2026-11-05 11:09:00,"981 Main St, Pune, MH",11.95,11,Nov,Pune
+10289,MacBook Pro Laptop,1,1700.0,2026-05-16 13:54:00,"579 Main St, Hyderabad, TS",1700.0,5,May,Hyderabad
+10419,USB-C Charging Cable,2,11.95,2026-10-18 08:05:00,"878 Main St, Pune, MH",23.9,10,Oct,Pune
+10392,Lightning Charging Cable,1,14.95,2026-07-21 20:40:00,"319 Main St, Mumbai, MH",14.95,7,Jul,Mumbai
+10593,USB-C Charging Cable,1,11.95,2026-03-25 13:50:00,"998 Main St, Pune, MH",11.95,3,Mar,Pune
+11087,Lightning Charging Cable,1,14.95,2026-09-08 18:35:00,"653 Main St, Delhi, DL",14.95,9,Sep,Delhi
+10648,MacBook Pro Laptop,2,1700.0,2026-10-07 16:22:00,"451 Main St, Kolkata, WB",3400.0,10,Oct,Kolkata
+10521,27in 4K Gaming Monitor,1,389.99,2026-09-14 12:12:00,"409 Main St, Delhi, DL",389.99,9,Sep,Delhi
+10065,USB-C Charging Cable,1,11.95,2026-05-27 17:11:00,"359 Main St, Chennai, TN",11.95,5,May,Chennai
+10015,Wired Headphones,1,19.99,2026-03-02 17:54:00,"918 Main St, Chennai, TN",19.99,3,Mar,Chennai
+11065,iPhone 15,1,799.0,2026-07-14 21:56:00,"301 Main St, Bengaluru, KA",799.0,7,Jul,Bengaluru
+10493,MacBook Pro Laptop,2,1700.0,2026-05-22 19:21:00,"364 Main St, Delhi, DL",3400.0,5,May,Delhi
+10380,Apple AirPods,1,150.0,2026-05-06 16:56:00,"866 Main St, Pune, MH",150.0,5,May,Pune
+10188,Lightning Charging Cable,3,14.95,2026-08-15 16:10:00,"684 Main St, Hyderabad, TS",44.849999999999994,8,Aug,Hyderabad
+10764,Bose SoundSport Headphones,1,99.99,2026-10-16 18:12:00,"120 Main St, Delhi, DL",99.99,10,Oct,Delhi
+10217,USB-C Charging Cable,1,11.95,2026-05-14 20:20:00,"232 Main St, Bengaluru, KA",11.95,5,May,Bengaluru
+10792,Apple AirPods,2,150.0,2026-09-07 18:34:00,"952 Main St, Delhi, DL",300.0,9,Sep,Delhi
+11077,Mechanical Keyboard,1,89.5,2026-06-05 14:10:00,"415 Main St, Mumbai, MH",89.5,6,Jun,Mumbai
+10879,Wired Headphones,1,19.99,2026-01-25 13:21:00,"743 Main St, Chennai, TN",19.99,1,Jan,Chennai
+10338,Lightning Charging Cable,1,14.95,2026-10-12 16:55:00,"800 Main St, Mumbai, MH",14.95,10,Oct,Mumbai
+10720,USB-C Charging Cable,1,11.95,2026-10-13 21:08:00,"219 Main St, Hyderabad, TS",11.95,10,Oct,Hyderabad
+10296,USB-C Charging Cable,1,11.95,2026-08-23 09:15:00,"152 Main St, Pune, MH",11.95,8,Aug,Pune
+11017,USB-C Charging Cable,1,11.95,2026-03-28 15:45:00,"383 Main St, Bengaluru, KA",11.95,3,Mar,Bengaluru
+10456,27in 4K Gaming Monitor,2,389.99,2026-08-16 19:53:00,"728 Main St, Pune, MH",779.98,8,Aug,Pune
+10816,Wired Headphones,2,19.99,2026-08-20 17:05:00,"305 Main St, Delhi, DL",39.98,8,Aug,Delhi
+10270,27in 4K Gaming Monitor,1,389.99,2026-05-06 09:57:00,"115 Main St, Mumbai, MH",389.99,5,May,Mumbai
+10996,Wired Headphones,1,19.99,2026-02-20 18:21:00,"443 Main St, Mumbai, MH",19.99,2,Feb,Mumbai
+10202,Bose SoundSport Headphones,1,99.99,2026-02-10 19:06:00,"40 Main St, Delhi, DL",99.99,2,Feb,Delhi
+10162,USB-C Charging Cable,1,11.95,2026-09-14 10:47:00,"306 Main St, Kolkata, WB",11.95,9,Sep,Kolkata
+10730,Apple AirPods,1,150.0,2026-03-06 21:51:00,"599 Main St, Delhi, DL",150.0,3,Mar,Delhi
+10402,iPhone 15,1,799.0,2026-12-24 14:31:00,"496 Main St, Mumbai, MH",799.0,12,Dec,Mumbai
+10703,Apple AirPods,1,150.0,2026-06-07 08:15:00,"127 Main St, Chennai, TN",150.0,6,Jun,Chennai
+11130,Wired Headphones,1,19.99,2026-04-28 21:49:00,"214 Main St, Chennai, TN",19.99,4,Apr,Chennai
+10566,Lightning Charging Cable,1,14.95,2026-09-15 17:19:00,"790 Main St, Mumbai, MH",14.95,9,Sep,Mumbai
+11022,27in 4K Gaming Monitor,1,389.99,2026-05-26 18:47:00,"97 Main St, Mumbai, MH",389.99,5,May,Mumbai
+11026,Wired Headphones,1,19.99,2026-07-28 08:49:00,"213 Main St, Delhi, DL",19.99,7,Jul,Delhi
+11105,USB-C Charging Cable,2,11.95,2026-12-10 11:08:00,"458 Main St, Bengaluru, KA",23.9,12,Dec,Bengaluru
+10206,USB-C Charging Cable,1,11.95,2026-01-22 19:27:00,"195 Main St, Patna, BR",11.95,1,Jan,Patna
+10035,Lightning Charging Cable,1,14.95,2026-12-12 21:30:00,"719 Main St, Bengaluru, KA",14.95,12,Dec,Bengaluru
+10776,27in 4K Gaming Monitor,1,389.99,2026-03-19 15:44:00,"266 Main St, Delhi, DL",389.99,3,Mar,Delhi
+10509,Wired Headphones,1,19.99,2026-12-17 16:01:00,"530 Main St, Pune, MH",19.99,12,Dec,Pune
+11196,USB-C Charging Cable,3,11.95,2026-11-25 17:45:00,"666 Main St, Chennai, TN",35.849999999999994,11,Nov,Chennai
+10092,iPhone 15,1,799.0,2026-10-17 10:07:00,"925 Main St, Mumbai, MH",799.0,10,Oct,Mumbai
+10898,Wired Headphones,1,19.99,2026-12-28 19:28:00,"583 Main St, Hyderabad, TS",19.99,12,Dec,Hyderabad
+10565,Lightning Charging Cable,1,14.95,2026-06-19 21:44:00,"728 Main St, Pune, MH",14.95,6,Jun,Pune
+10777,Lightning Charging Cable,2,14.95,2026-04-08 15:54:00,"198 Main St, Chennai, TN",29.9,4,Apr,Chennai
+10242,Wired Headphones,1,19.99,2026-12-01 14:09:00,"13 Main St, Pune, MH",19.99,12,Dec,Pune
+10014,Apple AirPods,3,150.0,2026-04-14 16:55:00,"875 Main St, Chennai, TN",450.0,4,Apr,Chennai
+10316,Apple AirPods,2,150.0,2026-10-25 18:58:00,"646 Main St, Bengaluru, KA",300.0,10,Oct,Bengaluru
+10601,Wired Headphones,1,19.99,2026-03-24 08:25:00,"213 Main St, Kolkata, WB",19.99,3,Mar,Kolkata
+10388,iPhone 15,1,799.0,2026-03-14 19:49:00,"714 Main St, Hyderabad, TS",799.0,3,Mar,Hyderabad
+10167,Wired Headphones,4,19.99,2026-05-10 20:46:00,"959 Main St, Bengaluru, KA",79.96,5,May,Bengaluru
+10841,Wireless Mouse,1,29.99,2026-01-10 12:13:00,"230 Main St, Delhi, DL",29.99,1,Jan,Delhi
+10021,Wired Headphones,1,19.99,2026-09-07 09:38:00,"326 Main St, Bengaluru, KA",19.99,9,Sep,Bengaluru
+10647,Wired Headphones,3,19.99,2026-09-28 20:48:00,"444 Main St, Chennai, TN",59.97,9,Sep,Chennai
+11155,MacBook Pro Laptop,1,1700.0,2026-09-21 12:13:00,"532 Main St, Mumbai, MH",1700.0,9,Sep,Mumbai
+10832,Wired Headphones,1,19.99,2026-07-12 13:22:00,"631 Main St, Delhi, DL",19.99,7,Jul,Delhi
+10563,USB-C Charging Cable,2,11.95,2026-03-04 15:57:00,"681 Main St, Mumbai, MH",23.9,3,Mar,Mumbai
+11182,iPhone 15,1,799.0,2026-06-12 19:11:00,"789 Main St, Delhi, DL",799.0,6,Jun,Delhi
+10687,USB-C Charging Cable,1,11.95,2026-09-03 13:57:00,"172 Main St, Mumbai, MH",11.95,9,Sep,Mumbai
+10958,USB-C Charging Cable,2,11.95,2026-01-23 18:46:00,"578 Main St, Bengaluru, KA",23.9,1,Jan,Bengaluru
+10190,USB-C Charging Cable,2,11.95,2026-04-07 21:55:00,"340 Main St, Delhi, DL",23.9,4,Apr,Delhi
+10976,Lightning Charging Cable,2,14.95,2026-05-18 16:35:00,"755 Main St, Bengaluru, KA",29.9,5,May,Bengaluru
+10700,Wired Headphones,2,19.99,2026-07-26 13:53:00,"421 Main St, Kolkata, WB",39.98,7,Jul,Kolkata
+10511,Apple AirPods,1,150.0,2026-09-12 19:07:00,"615 Main St, Kolkata, WB",150.0,9,Sep,Kolkata
+11083,27in 4K Gaming Monitor,1,389.99,2026-07-15 21:09:00,"558 Main St, Chennai, TN",389.99,7,Jul,Chennai
+10475,USB-C Charging Cable,1,11.95,2026-08-04 15:12:00,"411 Main St, Bengaluru, KA",11.95,8,Aug,Bengaluru
+10857,USB-C Charging Cable,1,11.95,2026-01-18 20:11:00,"196 Main St, Delhi, DL",11.95,1,Jan,Delhi
+10748,Wired Headphones,1,19.99,2026-08-23 16:31:00,"247 Main St, Bengaluru, KA",19.99,8,Aug,Bengaluru
+10253,27in 4K Gaming Monitor,2,389.99,2026-11-12 09:28:00,"222 Main St, Bengaluru, KA",779.98,11,Nov,Bengaluru
+10022,USB-C Charging Cable,1,11.95,2026-03-15 16:00:00,"132 Main St, Delhi, DL",11.95,3,Mar,Delhi
+11185,Apple AirPods,4,150.0,2026-02-11 09:55:00,"895 Main St, Delhi, DL",600.0,2,Feb,Delhi
+10277,USB-C Charging Cable,1,11.95,2026-11-12 14:46:00,"732 Main St, Delhi, DL",11.95,11,Nov,Delhi
+10956,Wired Headphones,1,19.99,2026-06-22 09:19:00,"818 Main St, Mumbai, MH",19.99,6,Jun,Mumbai
+10386,Wired Headphones,1,19.99,2026-11-17 11:25:00,"326 Main St, Delhi, DL",19.99,11,Nov,Delhi
+10806,iPhone 15,1,799.0,2026-10-02 11:56:00,"220 Main St, Delhi, DL",799.0,10,Oct,Delhi
+10344,Lightning Charging Cable,1,14.95,2026-07-11 09:31:00,"472 Main St, Hyderabad, TS",14.95,7,Jul,Hyderabad
+10770,USB-C Charging Cable,1,11.95,2026-11-20 20:02:00,"721 Main St, Bengaluru, KA",11.95,11,Nov,Bengaluru
+10131,27in 4K Gaming Monitor,1,389.99,2026-07-17 11:24:00,"137 Main St, Mumbai, MH",389.99,7,Jul,Mumbai
+10872,Apple AirPods,4,150.0,2026-05-22 09:55:00,"841 Main St, Pune, MH",600.0,5,May,Pune
+11124,Wired Headphones,2,19.99,2026-11-23 13:58:00,"627 Main St, Mumbai, MH",39.98,11,Nov,Mumbai
+10088,iPhone 15,1,799.0,2026-09-15 15:16:00,"148 Main St, Bengaluru, KA",799.0,9,Sep,Bengaluru
+10331,USB-C Charging Cable,1,11.95,2026-06-10 12:25:00,"964 Main St, Hyderabad, TS",11.95,6,Jun,Hyderabad
+10467,Bose SoundSport Headphones,2,99.99,2026-05-25 13:42:00,"531 Main St, Chennai, TN",199.98,5,May,Chennai
+10122,USB-C Charging Cable,1,11.95,2026-12-28 18:36:00,"847 Main St, Hyderabad, TS",11.95,12,Dec,Hyderabad
+11045,Wired Headphones,2,19.99,2026-12-23 13:55:00,"41 Main St, Delhi, DL",39.98,12,Dec,Delhi
+11096,Lightning Charging Cable,1,14.95,2026-03-04 09:54:00,"90 Main St, Delhi, DL",14.95,3,Mar,Delhi
+11131,iPhone 15,1,799.0,2026-10-26 12:59:00,"834 Main St, Delhi, DL",799.0,10,Oct,Delhi
+10861,MacBook Pro Laptop,1,1700.0,2026-11-10 21:26:00,"770 Main St, Bengaluru, KA",1700.0,11,Nov,Bengaluru
+11127,iPhone 15,1,799.0,2026-02-08 13:57:00,"436 Main St, Bengaluru, KA",799.0,2,Feb,Bengaluru
