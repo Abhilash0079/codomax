@@ -29,5 +29,5 @@ An end-to-end machine learning project that classifies Amazon product reviews as
 
 ## How to Run
 1. Clone this repository.
-2. Run the data cleaning notebook to generate `cleaned_revies_data.csv`.
+2. Run the data cleaning notebook to generate `cleaned_reviews_data.csv`.
 3. Open and run the feature extraction, training, and evaluation notebook (Step 3 & Step 4) to view metrics, save `confusion_matrix.png`, and test new reviews.
