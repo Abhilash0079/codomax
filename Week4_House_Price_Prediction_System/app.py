@@ -1,6 +1,9 @@
 import joblib
 import pandas as pd
 import streamlit as st
+from pathlib import Path
+
+MODEL_PATH = Path(__file__).parent/"house_price_model.pkl"
 
 st.set_page_config(
     page_title="House Price Prediction System",
@@ -10,7 +13,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_model():
-    return joblib.load("models/house_price_model.pkl")
+    return joblib.load(MODEL_PATH)
 
 model = load_model()
 
