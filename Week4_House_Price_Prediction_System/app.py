@@ -3,7 +3,7 @@ import pandas as pd
 import streamlit as st
 from pathlib import Path
 
-MODEL_PATH = Path(__file__).parent/"house_price_model.pkl"
+MODEL_PATH = Path(__file__).parent/"models"/"house_price_model.pkl"
 
 st.set_page_config(
     page_title="House Price Prediction System",
